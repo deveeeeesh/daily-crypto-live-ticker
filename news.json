@@ -1,6 +1,16 @@
 {
- "updated": "2026-11-29T10:18:20.164Z",
+ "updated": "2026-11-29T18:45:09.844Z",
  "items": [
+  {
+   "id": "95806b20783b",
+   "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+   "published": "2026-11-29T17:01:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "a931455baf88",
    "title": "Inside Bhutan’s Bitcoin Strategy w/ 3iQ’s Tommaso Mancuso",
@@ -67,86 +77,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560",
    "published": "2026-11-27T18:13:45.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "88f17e0fded0",
-   "title": "Russia’s VTB Opens Bitcoin Trading as Central Bank Finalizes Crypto Test",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/russia-vtb-bitcoin-trading-crypto-test",
-   "published": "2026-11-27T17:06:12.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "540c666c9f10",
-   "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-27T16:48:51.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "c09b1c75bb34",
-   "title": "Peter St. Onge: “Massively Bullish” for Bitcoin if Fed Abandons 2% Inflation Target",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/peter-st-onge-massively-bullish-for-bitcoin-if-fed-abandons-2-inflation-target",
-   "published": "2026-11-27T14:45:09.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "9a49c311f7dd",
-   "title": "AI math breakthroughs revive Bitcoin security fears, but practical threat remains unproven: K33",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549",
-   "published": "2026-11-27T14:24:21.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "cada6eb15dbb",
-   "title": "Bitcoin Price Trades Near $61,300 as Tech Stock Futures Rally",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-61300-tech-futures",
-   "published": "2026-11-27T13:57:15.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "15f44498adb3",
-   "title": "What's on the Ethereum Roadmap: Glamsterdam, Hegotá and Beyond",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/resources/whats-on-ethereum-roadmap-glamsterdam-hegota-beyond",
-   "published": "2026-11-27T13:50:04.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "46877b716e30",
-   "title": "Galaxy Withdraws Call That Bitcoin’s Bear Market Ended in June",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/markets/galaxy-withdraws-bitcoin-bear",
-   "published": "2026-11-27T13:30:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "bf6687072666",
-   "title": "Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-27T11:14:28.000Z",
    "coins": [
     "BTC"
    ]
