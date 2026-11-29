@@ -1,6 +1,16 @@
 {
- "updated": "2026-11-28T21:11:40.061Z",
+ "updated": "2026-11-29T10:18:20.164Z",
  "items": [
+  {
+   "id": "a931455baf88",
+   "title": "Inside Bhutan’s Bitcoin Strategy w/ 3iQ’s Tommaso Mancuso",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/inside-bhutans-bitcoin-strategy-w-3iqs-tommaso-mancuso",
+   "published": "2026-11-28T15:00:12.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "38630d86b40b",
    "title": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
@@ -137,46 +147,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
    "published": "2026-11-27T11:14:28.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "1f6a54ba2530",
-   "title": "Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
-   "published": "2026-11-27T10:15:51.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "513d5c57004f",
-   "title": "Ethereum devs schedule Glamsterdam upgrade for Hoodi testnet on Dec. 15",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051",
-   "published": "2026-11-27T07:51:14.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "483b025b66d5",
-   "title": "Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-27T04:47:36.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "c3e2e3abfe73",
-   "title": "JPMorgan flags bitcoin ‘capitulation,’ Democrats push back on SEC’s crypto plans, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-11-26-jpmorgan-bitcoin-capitulation-democrats-sec-crypto-plans-more-news-447025",
-   "published": "2026-11-27T02:20:00.000Z",
    "coins": [
     "BTC"
    ]
