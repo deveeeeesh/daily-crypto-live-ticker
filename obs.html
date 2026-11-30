@@ -95,6 +95,28 @@
   #subslot .win { position: absolute; left: 1704px; top: 1016px; width: 192px; height: 48px; box-sizing: border-box; border: 1.5px solid rgba(255,255,255,.18); border-radius: 9px; }
   body.preview #subslot .win { background: #2a2c31; display: flex; align-items: center; justify-content: center; font: 700 12px Inter, sans-serif; color: #8a8c92; }
 
+  /* Channel handles chip (default; handles.js): lower right of the CRYPTO LIVE bar, rotates YouTube -> Twitch -> Kick.
+     &subslot=1 brings back the old LIVE SUBS window-capture frame, &subslot=0 the API counter. */
+  body.handles #tick { width: 1318px; }   /* messages end at x 1568 */
+  #hsep { position: absolute; left: 1579px; top: 1013px; width: 1.5px; height: 54px; display: none;
+          background: linear-gradient(180deg, transparent, rgba(245,183,49,.5), transparent); }
+  body.handles #hsep { display: block; }
+  #hnd { position: absolute; left: 1590px; top: 1011px; width: 312px; height: 58px; box-sizing: border-box; border-radius: 14px; display: none;
+         align-items: center; gap: 11px; padding: 0 14px 0 11px; overflow: hidden;
+         background: linear-gradient(90deg, var(--a2), rgba(10,11,13,.92) 72%); border: 2px solid var(--a); box-shadow: 0 0 16px var(--a3);
+         transition: border-color .45s, box-shadow .45s, background .45s; --a: #FF0033; --a2: rgba(255,0,51,.18); --a3: rgba(255,0,51,.35); }
+  body.handles #hnd { display: flex; }
+  #hnd.tw { --a: #9146FF; --a2: rgba(145,70,255,.22); --a3: rgba(145,70,255,.45); }
+  #hnd.kk { --a: #53FC18; --a2: rgba(83,252,24,.14); --a3: rgba(83,252,24,.35); }
+  #hnd .ic, #hnd .col { transition: transform .42s cubic-bezier(.22,1,.36,1), opacity .42s; }
+  #hnd .ic { display: flex; flex-shrink: 0; }
+  #hnd .col { display: flex; flex-direction: column; line-height: 1; min-width: 0; }
+  #hnd .l { font: 900 10px Inter, sans-serif; letter-spacing: 2.2px; color: var(--a); transition: color .45s; }
+  #hnd .n { font: 800 21px Inter, sans-serif; color: #F4F4F2; margin-top: 5px; letter-spacing: -.2px; white-space: nowrap; }
+  #hnd .n i { font-style: normal; color: #9a9ca2; font-weight: 600; }
+  #hnd.out .ic, #hnd.out .col { transform: translateY(-120%); opacity: 0; transition: transform .32s cubic-bezier(.55,0,1,.45), opacity .32s; }
+  #hnd.in .ic, #hnd.in .col { transform: translateY(120%); opacity: 0; transition: none; }
+
   /* preview only: show where Webcam / Display Capture go */
   .hole { position: absolute; display: none; align-items: center; justify-content: center; background: #2a2c31;
           font: 700 34px Inter, sans-serif; color: #8a8c92; border-radius: 18px; }
@@ -110,6 +132,7 @@
 <img id="bg" src="assets/overlay-bg.webp" alt="">
 <div id="tick"><div class="fl"></div><div class="fr"></div></div>
 <div id="cntsep"></div><div id="cnt"></div>
+<div id="hsep"></div><div id="hnd"><span class="ic"></span><div class="col"><span class="l"></span><span class="n"></span></div></div>
 <div id="subslot"><div class="sep"></div><div class="frame"></div><div class="lab"><svg width="30" height="30" viewBox="0 0 24 24"><rect x="1" y="4.5" width="22" height="15" rx="4.5" fill="#FF0033"/><path d="M10 8.6v6.8l5.8-3.4Z" fill="#fff"/></svg><div class="t"><b>LIVE</b><span>SUBS</span></div></div><div class="win"></div></div>
 <div id="clk"><span class="dot"></span><div class="col"><span class="l1">LIVE 24/7 · <span id="clkday"></span></span><span class="l2"><span id="clktime">--:--:--</span><small>IST</small></span></div></div>
 <div class="plate" id="BTC">
@@ -160,10 +183,12 @@
 
     const load = (src) => { const s = document.createElement("script"); s.src = src; document.body.appendChild(s); };
     if (!off("ticker")) load("slides.js");
-    // LIVE SUBS frame for an OBS Window Capture is the default; the API counter (counter.js) only runs with &subslot=0
-    const subslot = q.get("subslot") !== "0";
-    if (subslot) { document.body.classList.add("subslot"); if (q.get("preview")) document.querySelector("#subslot .win").textContent = "WINDOW CAPTURE"; }
-    else if (q.get("ytkey") || q.get("igtoken") || q.get("cntdemo")) load("counter.js"); // subscriber / follower counter
+    // Lower-right chip. Default: rotating YouTube / Twitch / Kick handles (handles.js).
+    // &subslot=1 = old LIVE SUBS frame for an OBS Window Capture; &subslot=0 = API counter (counter.js, needs &ytkey / &igtoken / &cntdemo)
+    const ss = q.get("subslot");
+    if (ss === "1") { document.body.classList.add("subslot"); if (q.get("preview")) document.querySelector("#subslot .win").textContent = "WINDOW CAPTURE"; }
+    else if (ss === "0") { if (q.get("ytkey") || q.get("igtoken") || q.get("cntdemo")) load("counter.js"); }
+    else { document.body.classList.add("handles"); load("handles.js"); }
     if (!off("price")) load("price.js");
     if (!off("news")) load("news.js");
   })();
