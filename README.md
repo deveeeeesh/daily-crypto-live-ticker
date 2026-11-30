@@ -8,11 +8,11 @@ OBS Browser Source overlay for the Daily Crypto 24/7 stream. It is a transparent
 
 ## All in one (`obs.html`): use this in OBS
 `https://deveeeeesh.github.io/daily-crypto-live-ticker/obs.html` as ONE Browser Source (1920x1080, position 0,0) on top of Webcam + Display Capture. No chroma key: the webcam (24,560 420x348) and display (460,100 1436x808) holes are transparent.
-- Layers: `assets/overlay-bg.webp` (static still of the Remotion overlay, comp `DailyCryptoObs-overlay-news` with `staticBg`) -> CRYPTO LIVE text (`assets/ticker-strip.webp`, CSS scroll, 5537 px per 30 s) -> price plates (`price.js/css`) -> news strip (`news.js/css`).
+- Layers: `assets/overlay-bg.webp` (static still of the Remotion overlay, comp `DailyCryptoObs-overlay-news` with `staticBg`) -> CRYPTO LIVE messages (`slides.js`: one line at a time, slides in from the right, 5 s each, key words in gold; edit `LINES` there) -> price plates (`price.js/css`) -> news strip (`news.js/css`).
 - Options: `?price=0`, `?news=0`, `?ticker=0`, `?preview=1` (grey labelled holes), `?demo=1`.
 - **VDO.Ninja face cam** in the webcam slot: add `&vdo=STREAM_ID&vdopw=PASSWORD&vdoroom=ROOM` to the OBS link (and `&vdomute=1` to drop its audio). The page builds the view link (`solo`, `cleanoutput`, `cover`, `transparent`, `scale=100`) and puts it under the overlay frame. While the camera is off, the slot stays transparent, like a normal webcam hole. Never commit the ID or password: they live only in the OBS URL on the VPS.
 - `index.html` (price only) and `news.html` (news only) still work and share the same JS/CSS.
-- To change the overlay look or the ticker text: re-render the still / strip and replace the two files in `assets/`.
+- To change the overlay look: re-render the still and replace `assets/overlay-bg.webp`. To change the bottom messages: edit `LINES` in `slides.js`.
 
 ## News strip (`news.html`)
 Second OBS Browser Source: `https://deveeeeesh.github.io/daily-crypto-live-ticker/news.html` (1920x1080, position 0,0). It shows one BTC/ETH headline at a time on the golden-line lane, above the CRYPTO LIVE ticker. Each headline stays 8 s.

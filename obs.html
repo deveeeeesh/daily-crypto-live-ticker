@@ -20,19 +20,25 @@
   body { position: relative; } /* everything is placed on the 1920x1080 page, not the viewport */
   #bg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: block; user-select: none; }
 
-  /* CRYPTO LIVE ticker text: same geometry as DailyCryptoObs.tsx Ticker (bar y996 h84, 3px gold top border,
-     text area from x250). One copy of the text = 5537 px. Speed 90 px/s = exactly 3 px per frame at OBS 30 fps (no judder). */
+  /* CRYPTO LIVE bar text (slides.js): one message at a time, slides in from the right, holds 5 s,
+     slides out to the left. Same text area as DailyCryptoObs.tsx Ticker: bar y996 h84 (3px gold top border), text from x250. */
+  @font-face { font-family: "Anton"; src: url("fonts/Anton.ttf") format("truetype"); font-display: block; }
   #tick { position: absolute; left: 250px; top: 999px; width: 1670px; height: 81px; overflow: hidden; }
-  #tick .track { position: absolute; left: 0; top: 0; height: 81px; display: flex; will-change: transform;
-                 animation: tick 61.522s linear infinite; }
-  #tick .track img { display: block; width: 5537px; height: 81px; flex-shrink: 0; }
-  @keyframes tick { from { transform: translateX(0); } to { transform: translateX(-5537px); } }
-  #tick .fl { position: absolute; left: 0; top: 0; bottom: 0; width: 60px; background: linear-gradient(90deg, #12110c, transparent); }
-  #tick .fr { position: absolute; right: 0; top: 0; bottom: 0; width: 80px; background: linear-gradient(270deg, #0d0d0c, transparent); }
+  #tick .sl { position: absolute; left: 36px; top: 0; height: 81px; display: flex; align-items: center; gap: 16px; white-space: nowrap;
+              will-change: transform; transform: translateX(0); transition: transform .55s cubic-bezier(.22,1,.36,1); }
+  #tick .sl.in { transform: translateX(1670px); transition: none; }
+  #tick .sl.out { transform: translateX(-1790px); opacity: .1; transition: transform .47s cubic-bezier(.55,0,1,.45), opacity .47s ease-in; }
+  #tick .sl svg { flex-shrink: 0; }
+  #tick .tx { font: 400 40px Anton, sans-serif; letter-spacing: 1.5px; color: #F4F4F2; line-height: 1; }
+  #tick .key { color: transparent; -webkit-background-clip: text; background-clip: text;
+               background-image: linear-gradient(100deg, #F5B731 40%, #FFF6D6 50%, #F5B731 60%); background-size: 300% 100%; background-position: 100% 0;
+               filter: drop-shadow(0 0 10px rgba(245,183,49,.35)); animation: keyshine .95s linear .6s 1 both; }
+  @keyframes keyshine { from { background-position: 100% 0; } to { background-position: 0 0; } }
+  #tick .fl { position: absolute; left: 0; top: 0; bottom: 0; width: 50px; background: linear-gradient(90deg, #12110c, transparent); z-index: 2; }
+  #tick .fr { position: absolute; right: 0; top: 0; bottom: 0; width: 70px; background: linear-gradient(270deg, #0d0d0c, transparent); z-index: 2; }
 
   /* VDO.Ninja face cam: sits under the overlay image, so the gold frame and rounded corners stay on top.
      Transparent while no video arrives, like a normal webcam hole. */
-  @font-face { font-family: "Anton"; src: url("fonts/Anton.ttf") format("truetype"); font-display: block; }
   #cam { position: absolute; left: 24px; top: 560px; width: 420px; height: 348px; border-radius: 18px; overflow: hidden; display: none; }
   body.vdo #cam { display: block; }
   body.vdo .hole.webcam { display: none !important; }
@@ -61,7 +67,7 @@
 <div class="hole webcam" style="left:24px;top:560px;width:420px;height:348px">WEBCAM</div>
 <div id="cam"></div>
 <img id="bg" src="assets/overlay-bg.webp" alt="">
-<div id="tick"><div class="track"><img src="assets/ticker-strip.webp" alt=""><img src="assets/ticker-strip.webp" alt=""></div><div class="fl"></div><div class="fr"></div></div>
+<div id="tick"><div class="fl"></div><div class="fr"></div></div>
 <div id="clk"><span class="dot"></span><div class="col"><span class="l1">LIVE 24/7 · <span id="clkday"></span></span><span class="l2"><span id="clktime">--:--:--</span><small>IST</small></span></div></div>
 <div class="plate" id="BTC">
   <div class="left"><div class="cap"><b>BTC</b> / USD · LIVE PRICE</div><div class="price">—</div></div>
@@ -110,6 +116,7 @@
     tickClock();
 
     const load = (src) => { const s = document.createElement("script"); s.src = src; document.body.appendChild(s); };
+    if (!off("ticker")) load("slides.js");
     if (!off("price")) load("price.js");
     if (!off("news")) load("news.js");
   })();
