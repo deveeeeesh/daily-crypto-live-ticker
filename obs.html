@@ -79,6 +79,22 @@
   #cnt.up .plus { display: block; }
   @keyframes plusin { from { transform: translateY(10px) scale(.6); opacity: 0; } }
 
+  /* LIVE SUBS frame (default; &subslot=0 turns it off): lower right of the CRYPTO LIVE bar. The window at
+     x1704 y1016 192x48 is cut out of the overlay image, so an OBS Window Capture placed UNDER this page shows through. */
+  body.subslot #tick { width: 1330px; }   /* messages end at x 1580 */
+  body.subslot #bg { -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080'%3E%3Cpath fill-rule='evenodd' d='M0%200H1920V1080H0Z%20M1713%201016H1887Q1896%201016%201896%201025V1055Q1896%201064%201887%201064H1713Q1704%201064%201704%201055V1025Q1704%201016%201713%201016Z'/%3E%3C/svg%3E") 0 0/1920px 1080px no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080'%3E%3Cpath fill-rule='evenodd' d='M0%200H1920V1080H0Z%20M1713%201016H1887Q1896%201016%201896%201025V1055Q1896%201064%201887%201064H1713Q1704%201064%201704%201055V1025Q1704%201016%201713%201016Z'/%3E%3C/svg%3E") 0 0/1920px 1080px no-repeat; }
+  #subslot { display: none; }
+  body.subslot #subslot { display: block; }
+  #subslot .sep { position: absolute; left: 1590px; top: 1013px; width: 1.5px; height: 54px; background: linear-gradient(180deg, transparent, rgba(245,183,49,.5), transparent); }
+  #subslot .frame { position: absolute; left: 1602px; top: 1010px; width: 300px; height: 60px; box-sizing: border-box; border: 2px solid #FF0033; border-radius: 14px; box-shadow: 0 0 16px rgba(255,0,51,.35); }
+  #subslot .lab { position: absolute; left: 1604px; top: 1012px; width: 96px; height: 56px; box-sizing: border-box; border-radius: 12px 0 0 12px; padding-left: 9px;
+                  display: flex; align-items: center; gap: 7px; background: linear-gradient(90deg, rgba(255,0,51,.18), rgba(10,11,13,.6)); }
+  #subslot .lab .t { display: flex; flex-direction: column; line-height: 1; }
+  #subslot .lab b { font: 900 11px Inter, sans-serif; letter-spacing: 1.8px; color: #ff6b86; }
+  #subslot .lab span { font: 400 19px Anton, sans-serif; letter-spacing: 1px; color: #F4F4F2; margin-top: 3px; }
+  #subslot .win { position: absolute; left: 1704px; top: 1016px; width: 192px; height: 48px; box-sizing: border-box; border: 1.5px solid rgba(255,255,255,.18); border-radius: 9px; }
+  body.preview #subslot .win { background: #2a2c31; display: flex; align-items: center; justify-content: center; font: 700 12px Inter, sans-serif; color: #8a8c92; }
+
   /* preview only: show where Webcam / Display Capture go */
   .hole { position: absolute; display: none; align-items: center; justify-content: center; background: #2a2c31;
           font: 700 34px Inter, sans-serif; color: #8a8c92; border-radius: 18px; }
@@ -94,6 +110,7 @@
 <img id="bg" src="assets/overlay-bg.webp" alt="">
 <div id="tick"><div class="fl"></div><div class="fr"></div></div>
 <div id="cntsep"></div><div id="cnt"></div>
+<div id="subslot"><div class="sep"></div><div class="frame"></div><div class="lab"><svg width="30" height="30" viewBox="0 0 24 24"><rect x="1" y="4.5" width="22" height="15" rx="4.5" fill="#FF0033"/><path d="M10 8.6v6.8l5.8-3.4Z" fill="#fff"/></svg><div class="t"><b>LIVE</b><span>SUBS</span></div></div><div class="win"></div></div>
 <div id="clk"><span class="dot"></span><div class="col"><span class="l1">LIVE 24/7 · <span id="clkday"></span></span><span class="l2"><span id="clktime">--:--:--</span><small>IST</small></span></div></div>
 <div class="plate" id="BTC">
   <div class="left"><div class="cap"><b>BTC</b> / USD · LIVE PRICE</div><div class="price">—</div></div>
@@ -143,7 +160,10 @@
 
     const load = (src) => { const s = document.createElement("script"); s.src = src; document.body.appendChild(s); };
     if (!off("ticker")) load("slides.js");
-    if (q.get("ytkey") || q.get("igtoken") || q.get("cntdemo")) load("counter.js"); // subscriber / follower counter
+    // LIVE SUBS frame for an OBS Window Capture is the default; the API counter (counter.js) only runs with &subslot=0
+    const subslot = q.get("subslot") !== "0";
+    if (subslot) { document.body.classList.add("subslot"); if (q.get("preview")) document.querySelector("#subslot .win").textContent = "WINDOW CAPTURE"; }
+    else if (q.get("ytkey") || q.get("igtoken") || q.get("cntdemo")) load("counter.js"); // subscriber / follower counter
     if (!off("price")) load("price.js");
     if (!off("news")) load("news.js");
   })();
