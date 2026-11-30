@@ -6,6 +6,13 @@ OBS Browser Source overlay for the Daily Crypto 24/7 stream. It is a transparent
 - Data sources, tried in this order: Binance WebSocket, then Coinbase WebSocket, then CoinGecko every 30 s. It reconnects on its own.
 - Test: `?demo=1` shows sample numbers for a layout check. `?source=coinbase` forces one feed.
 
+## All in one (`obs.html`): use this in OBS
+`https://deveeeeesh.github.io/daily-crypto-live-ticker/obs.html` as ONE Browser Source (1920x1080, position 0,0) on top of Webcam + Display Capture. No chroma key: the webcam (24,560 420x348) and display (460,100 1436x808) holes are transparent.
+- Layers: `assets/overlay-bg.webp` (static still of the Remotion overlay, comp `DailyCryptoObs-overlay-news` with `staticBg`) -> CRYPTO LIVE text (`assets/ticker-strip.webp`, CSS scroll, 5537 px per 30 s) -> price plates (`price.js/css`) -> news strip (`news.js/css`).
+- Options: `?price=0`, `?news=0`, `?ticker=0`, `?preview=1` (grey labelled holes), `?demo=1`.
+- `index.html` (price only) and `news.html` (news only) still work and share the same JS/CSS.
+- To change the overlay look or the ticker text: re-render the still / strip and replace the two files in `assets/`.
+
 ## News strip (`news.html`)
 Second OBS Browser Source: `https://deveeeeesh.github.io/daily-crypto-live-ticker/news.html` (1920x1080, position 0,0). It shows one BTC/ETH headline at a time on the golden-line lane, above the CRYPTO LIVE ticker. Each headline stays 8 s.
 - A headline younger than 30 min gets a red BREAKING chip. A newly arrived headline flashes: red backdrop, gold sweep, "NEW".

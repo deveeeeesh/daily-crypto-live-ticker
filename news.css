@@ -1,0 +1,44 @@
+  /* OBS Browser Source: 1920x1080, transparent, position 0,0.
+     Strip sits on the golden-line lane between the display capture (ends y=908) and the CRYPTO LIVE ticker (starts y=996). */
+  :root { --off:#F4F4F2; --gold:#F5B731; --red:#EF4444; --btc:#F7931A; --eth:#8C9EFF; --muted:#8A8C92; --black:#0A0B0D; }
+
+  #band {
+    position: absolute; left: 0; top: 922px; width: 1920px; height: 64px; overflow: hidden;
+    background: linear-gradient(180deg, transparent 0%, rgba(10,11,13,.78) 22%, rgba(10,11,13,.78) 78%, transparent 100%);
+    transition: background .6s ease; opacity: 0;
+  }
+  #band.ready { opacity: 1; transition: opacity .8s ease, background .6s ease; }
+  #band.flash { background: linear-gradient(180deg, transparent 0%, rgba(44,12,12,.86) 22%, rgba(44,12,12,.86) 78%, transparent 100%); }
+  #sweep { position: absolute; top: 10px; bottom: 10px; left: 0; width: 260px; transform: translateX(-300px) skewX(-20deg); will-change: transform; pointer-events: none;
+           background: linear-gradient(90deg, transparent, rgba(245,183,49,.30), transparent); opacity: 0; }
+  #band.flash #sweep { opacity: 1; animation: sweep 1.6s ease-in-out 3; }
+  @keyframes sweep { from { transform: translateX(-300px) skewX(-20deg); } to { transform: translateX(1940px) skewX(-20deg); } }
+
+  .slide { position: absolute; left: 24px; right: 24px; top: 0; height: 56px; display: flex; align-items: center; gap: 16px;
+           transition: transform .45s cubic-bezier(.2,.8,.2,1), opacity .45s ease; }
+  .slide.enter { transform: translateY(22px); opacity: 0; }
+  .slide.leave { transform: translateY(-22px); opacity: 0; }
+
+  .chip { font-family: Inter; font-weight: 900; font-size: 13px; letter-spacing: 2.6px; padding: 6px 11px 6px 9px; border-radius: 6px;
+          display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; flex-shrink: 0; }
+  .chip .dot { width: 8px; height: 8px; border-radius: 50%; }
+  .chip.news { background: rgba(244,244,242,.08); color: #cfd0d3; border: 1px solid rgba(244,244,242,.18); }
+  .chip.news .dot { background: var(--gold); box-shadow: 0 0 8px var(--gold); }
+  .chip.brk { background: var(--red); color: #fff; box-shadow: 0 0 18px rgba(239,68,68,.55); border: 1px solid transparent; }
+  .chip.brk .dot { background: #fff; box-shadow: 0 0 8px #fff; animation: blink 1s steps(2, start) infinite; }
+  #band.flash .chip.brk { animation: pulse 1s ease-in-out infinite; }
+  @keyframes blink { to { visibility: hidden; } }
+  @keyframes pulse { 50% { box-shadow: 0 0 30px rgba(239,68,68,.95); } }
+
+  .coin { font-family: Inter; font-weight: 900; font-size: 12px; letter-spacing: 2px; padding: 3px 7px; border-radius: 4px; border: 1.5px solid; flex-shrink: 0; }
+  .coin.BTC { color: var(--btc); border-color: rgba(247,147,26,.6); }
+  .coin.ETH { color: var(--eth); border-color: rgba(140,158,255,.6); }
+  .hl { font-family: Inter; font-weight: 650; font-size: 26px; color: var(--off); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+  #band.flash .hl { text-shadow: 0 0 18px rgba(255,255,255,.35); }
+  .meta { font-family: Inter; font-weight: 600; font-size: 16px; color: var(--muted); white-space: nowrap; flex-shrink: 0; }
+  .count { margin-left: auto; padding-left: 16px; font-family: Inter; font-weight: 700; font-size: 13px; letter-spacing: 2px; color: var(--muted); white-space: nowrap; flex-shrink: 0; }
+  .count.new { color: var(--red); }
+
+  #timer { position: absolute; left: 24px; right: 24px; bottom: 6px; height: 2px; background: rgba(245,183,49,.15); border-radius: 2px; }
+  #timer i { display: block; height: 100%; width: 100%; transform: scaleX(0); transform-origin: left center; will-change: transform; background: var(--gold); border-radius: 2px; box-shadow: 0 0 8px var(--gold); }
+  #band.flash #timer i { background: var(--red); box-shadow: 0 0 8px var(--red); }

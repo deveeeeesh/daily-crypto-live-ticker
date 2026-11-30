@@ -1,0 +1,50 @@
+  /* OBS Browser Source: 1920x1080, transparent, position 0,0.
+     Price plates sit inside the overlay's BITCOIN and ETHEREUM cards (DailyCryptoObs.tsx:
+     coins slot 24,100 420x444 -> two cards 420x214, gap 16), over the bottom sparkline row. */
+
+  :root {
+    --black: #0A0B0D; --off: #F4F4F2; --gold: #F5B731;
+    --green: #22C55E; --red: #EF4444; --btc: #F7931A; --eth: #8C9EFF; --muted: #8A8C92;
+  }
+
+  /* card inner area: card x 24..444, left accent stripe 8px + 2px border -> content from x 34.
+     plate spans the sparkline row: x 46..432, y = cardTop + 132 .. cardTop + 204 */
+  .plate {
+    position: absolute; left: 46px; width: 386px; height: 72px; box-sizing: border-box;
+    display: flex; align-items: center; gap: 12px; padding: 0 14px 0 16px;
+    border-radius: 12px; background: linear-gradient(180deg, #16150f 0%, #0c0d0f 100%);
+    border: 1.5px solid var(--c); box-shadow: inset 0 0 18px var(--glow), 0 6px 18px rgba(0,0,0,0.45);
+    opacity: 0; transition: opacity .6s ease;
+  }
+  .plate.ready { opacity: 1; }
+  #BTC { top: 232px; --c: rgba(247,147,26,0.55); --glow: rgba(247,147,26,0.10); }
+  #ETH { top: 462px; --c: rgba(140,158,255,0.55); --glow: rgba(140,158,255,0.10); }
+
+  .left { display: flex; flex-direction: column; justify-content: center; min-width: 0; flex: 1; }
+  .cap { font-family: "Inter"; font-weight: 800; font-size: 12px; letter-spacing: 2.6px; color: var(--muted); line-height: 1; margin-bottom: 6px; white-space: nowrap; }
+  .cap b { color: var(--tick); font-weight: 900; }
+  #BTC .cap { --tick: var(--btc); }
+  #ETH .cap { --tick: var(--eth); }
+  .price {
+    font-family: "Inter"; font-weight: 800; font-size: 36px; line-height: 1; color: var(--off); white-space: nowrap;
+    font-variant-numeric: tabular-nums; letter-spacing: -0.6px; transform-origin: left center;
+    transition: color .9s ease, text-shadow .9s ease;
+  }
+  .price.up   { color: var(--green); text-shadow: 0 0 14px rgba(34,197,94,0.55); transition: none; }
+  .price.down { color: var(--red);   text-shadow: 0 0 14px rgba(239,68,68,0.55); transition: none; }
+
+  .right { display: flex; flex-direction: column; align-items: center; flex-shrink: 0; }
+  .chg {
+    font-family: "Inter"; font-weight: 800; font-size: 17px; font-variant-numeric: tabular-nums; white-space: nowrap;
+    padding: 6px 10px; border-radius: 999px; min-width: 104px; text-align: center; box-sizing: border-box;
+  }
+  .chg.pos { color: var(--green); background: rgba(34,197,94,0.13); border: 1.5px solid rgba(34,197,94,0.5); }
+  .chg.neg { color: var(--red);   background: rgba(239,68,68,0.13); border: 1.5px solid rgba(239,68,68,0.5); }
+  .chg-cap { font-family: "Inter"; font-weight: 800; font-size: 10px; letter-spacing: 2.2px; color: var(--muted); margin-top: 5px; }
+
+  .status {
+    position: absolute; right: 10px; top: -10px; font-family: "Inter"; font-weight: 800; font-size: 10px; letter-spacing: 1.8px;
+    color: var(--black); background: var(--gold); padding: 3px 7px; border-radius: 5px; display: none;
+  }
+  .plate.stale .price, .plate.stale .chg { opacity: .45; }
+  .plate.stale .status { display: block; }
