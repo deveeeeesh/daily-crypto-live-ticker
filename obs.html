@@ -31,12 +31,11 @@
   #tick .fr { position: absolute; right: 0; top: 0; bottom: 0; width: 80px; background: linear-gradient(270deg, #0d0d0c, transparent); }
 
   /* VDO.Ninja face cam: sits under the overlay image, so the gold frame and rounded corners stay on top.
-     The iframe is transparent while no video arrives, so the Market Pulse cards underneath (pulse.js) show. */
+     Transparent while no video arrives, like a normal webcam hole. */
   @font-face { font-family: "Anton"; src: url("fonts/Anton.ttf") format("truetype"); font-display: block; }
   #cam { position: absolute; left: 24px; top: 560px; width: 420px; height: 348px; border-radius: 18px; overflow: hidden; display: none; }
   body.vdo #cam { display: block; }
   body.vdo .hole.webcam { display: none !important; }
-             background: radial-gradient(ellipse 70% 60% at 50% 40%, #1d1708 0%, #0A0B0D 75%); }
   #cam iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: transparent; }
 
   /* LIVE 24/7 + IST clock: replaces the baked LIVE pill (bg rendered with hideLive). Right edge at x 1411, y 26, h 46. */
@@ -56,12 +55,11 @@
 </style>
 <link rel="stylesheet" href="price.css">
 <link rel="stylesheet" href="news.css">
-<link rel="stylesheet" href="pulse.css">
 </head>
 <body>
 <div class="hole" style="left:460px;top:100px;width:1436px;height:808px">DISPLAY CAPTURE</div>
 <div class="hole webcam" style="left:24px;top:560px;width:420px;height:348px">WEBCAM</div>
-<div id="cam"><div id="pulse"></div></div>
+<div id="cam"></div>
 <img id="bg" src="assets/overlay-bg.webp" alt="">
 <div id="tick"><div class="track"><img src="assets/ticker-strip.webp" alt=""><img src="assets/ticker-strip.webp" alt=""></div><div class="fl"></div><div class="fr"></div></div>
 <div id="clk"><span class="dot"></span><div class="col"><span class="l1">LIVE 24/7 · <span id="clkday"></span></span><span class="l2"><span id="clktime">--:--:--</span><small>IST</small></span></div></div>
@@ -114,7 +112,6 @@
     const load = (src) => { const s = document.createElement("script"); s.src = src; document.body.appendChild(s); };
     if (!off("price")) load("price.js");
     if (!off("news")) load("news.js");
-    if (vdo) load("pulse.js"); // Market Pulse cards show in the cam slot while the camera is off
   })();
 </script>
 </body>
