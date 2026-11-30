@@ -30,17 +30,12 @@
   #tick .fr { position: absolute; right: 0; top: 0; bottom: 0; width: 80px; background: linear-gradient(270deg, #0d0d0c, transparent); }
 
   /* VDO.Ninja face cam: sits under the overlay image, so the gold frame and rounded corners stay on top.
-     The iframe is transparent while no video arrives, so the brand placeholder underneath shows. */
+     The iframe is transparent while no video arrives, so the Market Pulse cards underneath (pulse.js) show. */
   @font-face { font-family: "Anton"; src: url("fonts/Anton.ttf") format("truetype"); font-display: block; }
   #cam { position: absolute; left: 24px; top: 560px; width: 420px; height: 348px; border-radius: 18px; overflow: hidden; display: none; }
   body.vdo #cam { display: block; }
   body.vdo .hole.webcam { display: none !important; }
-  #cam .ph { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
              background: radial-gradient(ellipse 70% 60% at 50% 40%, #1d1708 0%, #0A0B0D 75%); }
-  #cam .ph .t { font: 400 40px Anton, sans-serif; letter-spacing: 1.5px; color: #F5B731; text-shadow: 0 0 18px rgba(245,183,49,.35); }
-  #cam .ph .s { display: flex; align-items: center; gap: 8px; font: 800 12px Inter, sans-serif; letter-spacing: 2.6px; color: #8A8C92; }
-  #cam .ph .s i { width: 8px; height: 8px; border-radius: 50%; background: #EF4444; animation: camdot 1.2s ease-in-out infinite; }
-  @keyframes camdot { 50% { opacity: .25; } }
   #cam iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: transparent; }
 
   /* preview only: show where Webcam / Display Capture go */
@@ -50,11 +45,12 @@
 </style>
 <link rel="stylesheet" href="price.css">
 <link rel="stylesheet" href="news.css">
+<link rel="stylesheet" href="pulse.css">
 </head>
 <body>
 <div class="hole" style="left:460px;top:100px;width:1436px;height:808px">DISPLAY CAPTURE</div>
 <div class="hole webcam" style="left:24px;top:560px;width:420px;height:348px">WEBCAM</div>
-<div id="cam"><div class="ph"><div class="t">DAILY CRYPTO</div><div class="s"><i></i>CAMERA CONNECTING…</div></div></div>
+<div id="cam"><div id="pulse"></div></div>
 <img id="bg" src="assets/overlay-bg.webp" alt="">
 <div id="tick"><div class="track"><img src="assets/ticker-strip.webp" alt=""><img src="assets/ticker-strip.webp" alt=""></div><div class="fl"></div><div class="fr"></div></div>
 <div class="plate" id="BTC">
@@ -98,6 +94,7 @@
     const load = (src) => { const s = document.createElement("script"); s.src = src; document.body.appendChild(s); };
     if (!off("price")) load("price.js");
     if (!off("news")) load("news.js");
+    if (vdo) load("pulse.js"); // Market Pulse cards show in the cam slot while the camera is off
   })();
 </script>
 </body>
