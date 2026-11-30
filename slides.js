@@ -70,6 +70,8 @@
       cur = make(LINES[ORDER[n % ORDER.length]]);
       n++;
       box.appendChild(cur);
+      const tx = cur.querySelector(".tx"), avail = box.clientWidth - 36 - 56;
+      for (let fs = 40; fs > 30 && cur.scrollWidth > avail; fs--) tx.style.fontSize = (fs - 1) + "px"; // fit long lines
       void cur.offsetWidth;            // start the slide-in from the right
       cur.classList.remove("in");
     }, old ? EXIT_LEAD : 0);
