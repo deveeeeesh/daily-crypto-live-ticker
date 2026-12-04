@@ -1,6 +1,226 @@
 {
- "updated": "2026-12-04T16:13:37.259Z",
+ "updated": "2026-12-04T23:17:56.142Z",
  "items": [
+  {
+   "id": "b6a131d9d7f1",
+   "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+   "published": "2026-12-04T22:50:41.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "9a1335ab54a1",
+   "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+   "published": "2026-12-04T22:13:31.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "79c42c57b32f",
+   "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+   "published": "2026-12-04T22:06:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "3f8af16e5975",
+   "title": "UTXO Management Just Locked Bitcoin in a Post-Quantum Vault",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/utxo-management-just-locked-bitcoin-in-a-post-quantum-vault",
+   "published": "2026-12-04T22:00:06.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "71dbd7d0ed86",
+   "title": "Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/analyst-peter-brandt-bitcoin-breaking-50k-risks-further-downside-to-20k",
+   "published": "2026-12-04T20:50:33.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "b5cf3c0620dd",
+   "title": "Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/mark-moss-all-signs-point-to-a-bottom-with-bitcoin-post-quantum-fix-underway",
+   "published": "2026-12-04T20:27:22.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "aea7247ede78",
+   "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T20:15:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "aea05953fa4c",
+   "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+   "published": "2026-12-04T20:06:06.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "5ae088dfb52e",
+   "title": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000",
+   "published": "2026-12-04T19:56:15.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "7f721f0ea4ed",
+   "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+   "published": "2026-12-04T19:15:59.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "e69ecfed7e89",
+   "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+   "published": "2026-12-04T18:44:59.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "7b5ab2a1dcd8",
+   "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+   "published": "2026-12-04T18:22:11.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "1c4c807b4790",
+   "title": "Cryptographer Adam Back Speaks on Bitcoin’s Post-Quantum Plan",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/cryptographer-adam-back-speaks-on-bitcoins-post-quantum-plan",
+   "published": "2026-12-04T18:22:08.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d274bf29715a",
+   "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+   "published": "2026-12-04T18:15:47.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "416b68936f83",
+   "title": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000",
+   "published": "2026-12-04T18:13:21.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "a3b5554d7cb4",
+   "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+   "published": "2026-12-04T17:36:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "a7147ef725b8",
+   "title": "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/open-source-bitcoin-mining-lab-nairobi",
+   "published": "2026-12-04T17:30:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "1853aa1e4dca",
+   "title": "Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/markets/crypto-stocks-strategy-strive-slide",
+   "published": "2026-12-04T17:18:36.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "257a62cf58d1",
+   "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-04T17:02:57.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "330e37fd06c7",
+   "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+   "published": "2026-12-04T16:57:10.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "28fcaadb6df3",
+   "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
+   "published": "2026-12-04T16:28:51.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "f2d64b96c29d",
+   "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
+   "published": "2026-12-04T16:16:47.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "ab3717d25c93",
    "title": "Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed",
@@ -77,226 +297,6 @@
    "source": "Bitcoin Magazine",
    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-50000-test-jobs-report",
    "published": "2026-12-04T13:26:57.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "720e54603fd0",
-   "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
-   "published": "2026-12-04T13:17:47.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8415230ce769",
-   "title": "Metaplanet Opens Door to Selling 15% of Its Bitcoin, Drops 100,000 BTC Goal",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/metaplanet-sell-15-percent-bitcoin",
-   "published": "2026-12-04T13:02:01.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "e003ce5f3038",
-   "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T13:01:00.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "b86b2de81077",
-   "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
-   "published": "2026-12-04T12:39:57.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "cf1aafc350f4",
-   "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-   "published": "2026-12-04T12:27:35.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "1ba2df597b5d",
-   "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
-   "published": "2026-12-04T11:31:59.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "5dc85e15db24",
-   "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T10:54:21.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "41df548c20e4",
-   "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/netherlands-bitcoin",
-   "published": "2026-12-04T08:20:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "469328cb6f6f",
-   "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T07:52:32.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "bb50aece1a6b",
-   "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
-   "published": "2026-12-04T07:25:25.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8a0e76dec2db",
-   "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T07:17:55.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "8b23c621bc6e",
-   "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
-   "published": "2026-12-04T06:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "24f2f52e3a5f",
-   "title": "Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
-   "published": "2026-12-04T02:39:51.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "682bea754378",
-   "title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
-   "published": "2026-12-03T23:10:11.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0ccbcc741a85",
-   "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
-   "published": "2026-12-03T22:13:44.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "ab7d1ce46b0e",
-   "title": "Eric Yakes: Understanding Bitcoin’s Quantum Risk in the Age of AI",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/eric-yakes-understanding-bitcoins-quantum-risk-in-the-age-of-ai",
-   "published": "2026-12-03T21:00:14.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "4608a3a05456",
-   "title": "Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-quantum-crypto-stocks",
-   "published": "2026-12-03T20:58:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2e8748e240c9",
-   "title": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
-   "published": "2026-12-03T20:46:17.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "9a9cf0072ab3",
-   "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
-   "published": "2026-12-03T20:36:28.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "e7976fc0129c",
-   "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
-   "published": "2026-12-03T20:25:42.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "d17f5df643ff",
-   "title": "UTXO Management Locks Bitcoin in First Post-Quantum Vault by an Asset Manager",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/utxo-management-locks-bitcoin-in-first-post-quantum-vault-by-an-asset-manager",
-   "published": "2026-12-03T20:05:42.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "a3cfaadeb032",
-   "title": "Brandon Green: Bitcoin Faces A “Final Boss” Moment in AI Breaking Cryptography",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/brandon-green-bitcoin-faces-a-final-boss-moment-in-ai-breaking-cryptography",
-   "published": "2026-12-03T20:00:30.000Z",
    "coins": [
     "BTC"
    ]
