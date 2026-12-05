@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-05T04:28:56.915Z",
+ "updated": "2026-12-05T13:39:07.376Z",
  "items": [
+  {
+   "id": "6be3ba657d2b",
+   "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+   "published": "2026-12-05T04:31:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "68ee5979d2a1",
    "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
@@ -286,16 +296,6 @@
    "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T16:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "fca5e89c66c4",
-   "title": "Espresso reveals ‘quantum-safe’ Bitcoin method behind unusual mainnet transaction",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
    "published": "2026-12-04T16:00:00.000Z",
    "coins": [
     "BTC"
