@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-04T23:17:56.142Z",
+ "updated": "2026-12-05T04:28:56.915Z",
  "items": [
+  {
+   "id": "68ee5979d2a1",
+   "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
+   "published": "2026-12-05T02:30:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "62148afbb110",
+   "title": "Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
+   "published": "2026-12-05T02:00:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "2d8420ffca35",
+   "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
+   "published": "2026-12-05T01:50:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "95f1d304856d",
+   "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+   "published": "2026-12-05T01:48:30.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d599f343391d",
+   "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
+   "published": "2026-12-05T01:29:51.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "b6a131d9d7f1",
    "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
@@ -247,56 +297,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
    "published": "2026-12-04T16:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2ffdec69d488",
-   "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-   "published": "2026-12-04T15:45:42.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "f6200123a1a5",
-   "title": "Trump Signs Law Making Bitcoin Miners Pay Their Own Grid Costs",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/politics/trump-signs-law-bitcoin-grid-costs",
-   "published": "2026-12-04T15:35:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "a7cca244ec3f",
-   "title": "TD Cowen Says Quantum Risk Is Real, but Bitcoin Has Not Been Broken",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/td-cowen-quantum-risk-bitcoin-not-broken",
-   "published": "2026-12-04T13:45:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "f072fb4f0312",
-   "title": "Bitcoin Security Consortium Says No Public Attack Threatens Bitcoin’s Curve",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/bitcoin-security-consortium-valsorda",
-   "published": "2026-12-04T13:30:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "ae6424a9a858",
-   "title": "Bitcoin Price Holds Near $52,000 After Overnight Test of $50,000",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-50000-test-jobs-report",
-   "published": "2026-12-04T13:26:57.000Z",
    "coins": [
     "BTC"
    ]
