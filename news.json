@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-05T13:39:07.376Z",
+ "updated": "2026-12-05T21:29:44.674Z",
  "items": [
+  {
+   "id": "5887a149d94a",
+   "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+   "published": "2026-12-05T19:26:21.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "5bb62a2db911",
+   "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+   "published": "2026-12-05T14:01:04.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "6be3ba657d2b",
    "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
@@ -279,26 +299,6 @@
    "published": "2026-12-04T16:16:47.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "ab3717d25c93",
-   "title": "Espresso Systems Says Bitcoin Can Go Quantum-Safe Today, No Upgrade Needed",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/espresso-systems-quantum-safe-bitcoin-pqsb",
-   "published": "2026-12-04T16:05:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "f074a7227b10",
-   "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T16:00:00.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
