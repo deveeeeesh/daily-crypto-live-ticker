@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-05T21:29:44.674Z",
+ "updated": "2026-12-06T18:59:38.063Z",
  "items": [
+  {
+   "id": "3955ea7648ef",
+   "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
+   "published": "2026-12-06T18:00:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "48fca008bd24",
+   "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+   "published": "2026-12-06T17:14:44.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "09d9c0eb4e1e",
+   "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
+   "published": "2026-12-06T16:09:43.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "8ec69f7bc80e",
+   "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+   "published": "2026-12-06T16:01:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "274d22938eae",
+   "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+   "published": "2026-12-06T15:18:20.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "5887a149d94a",
    "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
@@ -179,126 +229,6 @@
    "published": "2026-12-04T19:15:59.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "e69ecfed7e89",
-   "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-   "published": "2026-12-04T18:44:59.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "7b5ab2a1dcd8",
-   "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
-   "published": "2026-12-04T18:22:11.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "1c4c807b4790",
-   "title": "Cryptographer Adam Back Speaks on Bitcoin’s Post-Quantum Plan",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/cryptographer-adam-back-speaks-on-bitcoins-post-quantum-plan",
-   "published": "2026-12-04T18:22:08.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d274bf29715a",
-   "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-   "published": "2026-12-04T18:15:47.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "416b68936f83",
-   "title": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000",
-   "published": "2026-12-04T18:13:21.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "a3b5554d7cb4",
-   "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-   "published": "2026-12-04T17:36:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "a7147ef725b8",
-   "title": "Gridless, Block and Btrust Launch Open-Source Bitcoin Mining Lab in Nairobi",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/open-source-bitcoin-mining-lab-nairobi",
-   "published": "2026-12-04T17:30:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "1853aa1e4dca",
-   "title": "Strategy (MSTR), Strive (ASST) Slide Again As Bitcoin Flirts with Below $50,000",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/markets/crypto-stocks-strategy-strive-slide",
-   "published": "2026-12-04T17:18:36.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "257a62cf58d1",
-   "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T17:02:57.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "330e37fd06c7",
-   "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
-   "published": "2026-12-04T16:57:10.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "28fcaadb6df3",
-   "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
-   "published": "2026-12-04T16:28:51.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "f2d64b96c29d",
-   "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
-   "published": "2026-12-04T16:16:47.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
