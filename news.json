@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-06T18:59:38.063Z",
+ "updated": "2026-12-07T01:05:08.596Z",
  "items": [
+  {
+   "id": "f78fb50c7b43",
+   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-06T23:18:18.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "62784a608f53",
+   "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+   "published": "2026-12-06T22:39:01.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "2f7bfc929340",
+   "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+   "published": "2026-12-06T20:13:40.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "3955ea7648ef",
    "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
@@ -127,106 +157,6 @@
    "source": "Bitcoin Magazine",
    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
    "published": "2026-12-05T01:29:51.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b6a131d9d7f1",
-   "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
-   "published": "2026-12-04T22:50:41.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "9a1335ab54a1",
-   "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
-   "published": "2026-12-04T22:13:31.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "79c42c57b32f",
-   "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-   "published": "2026-12-04T22:06:02.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "3f8af16e5975",
-   "title": "UTXO Management Just Locked Bitcoin in a Post-Quantum Vault",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/utxo-management-just-locked-bitcoin-in-a-post-quantum-vault",
-   "published": "2026-12-04T22:00:06.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "71dbd7d0ed86",
-   "title": "Analyst Peter Brandt: Bitcoin Breaking $50k Risks FURTHER Downside to $20K",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/analyst-peter-brandt-bitcoin-breaking-50k-risks-further-downside-to-20k",
-   "published": "2026-12-04T20:50:33.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b5cf3c0620dd",
-   "title": "Mark Moss: “All Signs Point to a Bottom” with Bitcoin Post-Quantum Fix Underway",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/mark-moss-all-signs-point-to-a-bottom-with-bitcoin-post-quantum-fix-underway",
-   "published": "2026-12-04T20:27:22.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "aea7247ede78",
-   "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-04T20:15:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "aea05953fa4c",
-   "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
-   "published": "2026-12-04T20:06:06.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "5ae088dfb52e",
-   "title": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000",
-   "published": "2026-12-04T19:56:15.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "7f721f0ea4ed",
-   "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
-   "published": "2026-12-04T19:15:59.000Z",
    "coins": [
     "BTC"
    ]
