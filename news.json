@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-07T01:05:08.596Z",
+ "updated": "2026-12-07T09:44:02.959Z",
  "items": [
+  {
+   "id": "f3028fe3f693",
+   "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T08:40:22.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "0b98bbba94bb",
+   "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+   "published": "2026-12-07T06:11:51.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "f78fb50c7b43",
    "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
@@ -82,6 +102,16 @@
    ]
   },
   {
+   "id": "eac65c2d2c8f",
+   "title": "“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/we-might-see-smoke-but-we-dont-see-fire-erik-cason-on-ai-and-bitcoins-cryptography",
+   "published": "2026-12-06T15:00:11.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
    "id": "5887a149d94a",
    "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
    "source": "The Block",
@@ -97,66 +127,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
    "published": "2026-12-05T14:01:04.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "6be3ba657d2b",
-   "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
-   "published": "2026-12-05T04:31:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "68ee5979d2a1",
-   "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
-   "published": "2026-12-05T02:30:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "62148afbb110",
-   "title": "Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
-   "published": "2026-12-05T02:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2d8420ffca35",
-   "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
-   "published": "2026-12-05T01:50:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "95f1d304856d",
-   "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-   "published": "2026-12-05T01:48:30.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d599f343391d",
-   "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
-   "published": "2026-12-05T01:29:51.000Z",
    "coins": [
     "BTC"
    ]
