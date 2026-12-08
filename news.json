@@ -1,6 +1,147 @@
 {
- "updated": "2026-12-08T08:24:53.037Z",
+ "updated": "2026-12-08T20:42:09.430Z",
  "items": [
+  {
+   "id": "4b0b4e56f723",
+   "title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography",
+   "published": "2026-12-08T19:25:16.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "16e6ba20e736",
+   "title": "Jordi Visser: Bitcoin & Crypto Are the Quantum High Ground",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/jordi-visser-bitcoin-crypto-are-the-quantum-high-ground",
+   "published": "2026-12-08T19:18:13.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "85d08ed19180",
+   "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T17:01:59.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "2e6eb064495c",
+   "title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers",
+   "published": "2026-12-08T15:47:50.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "ed5d122f4227",
+   "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T15:43:28.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "3d518ee8fd2c",
+   "title": "Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto",
+   "published": "2026-12-08T15:35:47.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "0a45277ac60e",
+   "title": "Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/empery-digital-empd-sells-its-last-bitcoin",
+   "published": "2026-12-08T15:22:27.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "b4577cbe2101",
+   "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+   "published": "2026-12-08T14:43:16.000Z",
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  {
+   "id": "e49d5e09423e",
+   "title": "TD Cowen: Quantum Scare Makes ‘Cryptographic Agility’ the Next Bitcoin Infrastructure Layer",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/td-cowen-quantum-scare-makes-cryptographic",
+   "published": "2026-12-08T13:55:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "4dbf1fd52ed6",
+   "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T13:30:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d73806c0f9f2",
+   "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+   "published": "2026-12-08T13:10:21.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "79598ff593e0",
+   "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+   "published": "2026-12-08T10:31:52.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "c020ef8a4b98",
+   "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T10:03:06.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "0a2fea4cead8",
+   "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T08:31:57.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "b80fc5ca8ab6",
    "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
@@ -157,146 +298,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
    "published": "2026-12-07T19:33:43.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "6b9a6f987f85",
-   "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
-   "published": "2026-12-07T19:33:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "02d5480b83bf",
-   "title": "Binance Moves $15 Billion in Bitcoin to Quantum-Safe Addresses as CZ Says He Kept Buying",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/binance-moves-15b-in-bitcoin-to-quantum",
-   "published": "2026-12-07T18:37:32.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2d5e51362959",
-   "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
-   "published": "2026-12-07T18:16:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "692c8fbba699",
-   "title": "The Quantum Issue: Hourglass, A Radical Post-Quantum Compromise for the Satoshi Era Horde",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/print/the-quantum-issue-hourglass-a-radical-post-quantum-compromise-for-the-satoshi-era-horde",
-   "published": "2026-12-07T17:50:19.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "630773a8e740",
-   "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
-   "published": "2026-12-07T17:46:04.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "69f35c3138ce",
-   "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T17:17:35.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "221175f92042",
-   "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
-   "published": "2026-12-07T16:46:02.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d80ba890f9ab",
-   "title": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
-   "published": "2026-12-07T16:30:15.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "25f0ad461d10",
-   "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
-   "published": "2026-12-07T16:25:06.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "6d255f7f82a0",
-   "title": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
-   "published": "2026-12-07T16:17:54.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "3e55bf5dcb62",
-   "title": "Tesla (TSLA) Calls Off SpaceX (SPCX) Merger as Musk Spends Weekend Defending Bitcoin",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/tesla-tsla-calls-off-spacex-spcx-merger",
-   "published": "2026-12-07T15:50:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "f3b7241380f7",
-   "title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
-   "published": "2026-12-07T15:38:54.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "9820945d76fe",
-   "title": "BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum",
-   "published": "2026-12-07T15:23:36.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "3224ffddb74c",
-   "title": "H100 Loses 92.8 Bitcoin in Deribit Liquidations Days After Launching Active Trading Pool",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/h100-loses-92-8-bitcoin-in-deribit",
-   "published": "2026-12-07T15:15:00.000Z",
    "coins": [
     "BTC"
    ]
