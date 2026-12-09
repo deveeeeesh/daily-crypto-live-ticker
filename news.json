@@ -1,6 +1,216 @@
 {
- "updated": "2026-12-09T05:07:17.192Z",
+ "updated": "2026-12-09T18:52:36.938Z",
  "items": [
+  {
+   "id": "86d887ad19fc",
+   "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
+   "published": "2026-12-09T17:19:04.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d5ff2f91150a",
+   "title": "Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656",
+   "published": "2026-12-09T17:00:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "bc6fa8ed08ad",
+   "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T16:27:50.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "aecb7e7a8858",
+   "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+   "published": "2026-12-09T16:16:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "a8eca5ea0c34",
+   "title": "Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/bitcoin-will-be-quantum-ready-in-months-says-finney-foundations-conner-brown",
+   "published": "2026-12-09T15:00:34.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d6de024f5812",
+   "title": "Bitcoin Price Nears $50,000 for the First Time Since Friday’s Break Below",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-flirts-with-50000",
+   "published": "2026-12-09T14:19:31.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "4b37e0f49903",
+   "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T14:16:46.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "12ee2f043558",
+   "title": "Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in ‘war mode’",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
+   "published": "2026-12-09T14:00:00.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "454ca5dae04d",
+   "title": "Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since October",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/bitcoin-etfs-pull-in-418-million",
+   "published": "2026-12-09T13:55:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "f775b8d92986",
+   "title": "Bitcoin likely hit cycle low in last week’s selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
+   "published": "2026-12-09T13:45:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "3ae270c609a8",
+   "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
+   "published": "2026-12-09T13:40:05.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "467df1568ee3",
+   "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T13:30:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "4e9a2764814a",
+   "title": "Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don’t Exist Yet",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum",
+   "published": "2026-12-09T13:06:59.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "abef7f254577",
+   "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T11:05:16.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d37fcb72ba89",
+   "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+   "published": "2026-12-09T09:49:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "43be96cbf599",
+   "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+   "published": "2026-12-09T09:16:31.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "a76e8203d8e1",
+   "title": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
+   "published": "2026-12-09T09:01:05.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "ae3229147b80",
+   "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T08:56:39.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "c75b27b6eb0f",
+   "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T08:20:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "2dbd53974cee",
+   "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T05:44:07.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "f69f6724d073",
+   "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
+   "published": "2026-12-09T05:25:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "00c365475d2b",
    "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
@@ -87,218 +297,6 @@
    "source": "Bitcoin Magazine",
    "link": "https://bitcoinmagazine.com/videos/bitwises-bradley-duke-bitcoin-will-defeat-its-final-boss-investors-bought-the-dip-at-41k",
    "published": "2026-12-08T20:30:06.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "4b0b4e56f723",
-   "title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography",
-   "published": "2026-12-08T19:25:16.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "16e6ba20e736",
-   "title": "Jordi Visser: Bitcoin & Crypto Are the Quantum High Ground",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/jordi-visser-bitcoin-crypto-are-the-quantum-high-ground",
-   "published": "2026-12-08T19:18:13.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "6dd323d942f2",
-   "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
-   "published": "2026-12-08T17:54:43.000Z",
-   "coins": [
-    "BTC",
-    "ETH"
-   ]
-  },
-  {
-   "id": "85d08ed19180",
-   "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T17:01:59.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d81cdb2bcd9a",
-   "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
-   "published": "2026-12-08T16:17:19.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2e6eb064495c",
-   "title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers",
-   "published": "2026-12-08T15:47:50.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "ed5d122f4227",
-   "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T15:43:28.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "3d518ee8fd2c",
-   "title": "Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto",
-   "published": "2026-12-08T15:35:47.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0a45277ac60e",
-   "title": "Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/empery-digital-empd-sells-its-last-bitcoin",
-   "published": "2026-12-08T15:22:27.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b4577cbe2101",
-   "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
-   "published": "2026-12-08T14:43:16.000Z",
-   "coins": [
-    "BTC",
-    "ETH"
-   ]
-  },
-  {
-   "id": "e49d5e09423e",
-   "title": "TD Cowen: Quantum Scare Makes ‘Cryptographic Agility’ the Next Bitcoin Infrastructure Layer",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/td-cowen-quantum-scare-makes-cryptographic",
-   "published": "2026-12-08T13:55:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "4dbf1fd52ed6",
-   "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T13:30:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "4f250e2e7585",
-   "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
-   "published": "2026-12-08T13:18:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d73806c0f9f2",
-   "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
-   "published": "2026-12-08T13:10:21.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "080b528021c7",
-   "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
-   "published": "2026-12-08T10:52:16.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "79598ff593e0",
-   "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
-   "published": "2026-12-08T10:31:52.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "c020ef8a4b98",
-   "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T10:03:06.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0a2fea4cead8",
-   "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T08:31:57.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b80fc5ca8ab6",
-   "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T07:43:49.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2b21ace877d0",
-   "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
-   "published": "2026-12-08T07:38:25.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "6a8116dbb6c5",
-   "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T05:57:10.000Z",
    "coins": [
     "BTC"
    ]
