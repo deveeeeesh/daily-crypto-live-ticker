@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-08T20:42:09.430Z",
+ "updated": "2026-12-09T05:07:17.192Z",
  "items": [
+  {
+   "id": "00c365475d2b",
+   "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+   "published": "2026-12-09T04:14:28.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "8f198aa7b627",
+   "title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
+   "published": "2026-12-08T23:23:58.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "b44c1533ce08",
+   "title": "Bitcoin: The Whales Have Arrived",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/bitcoin-the-whales-have-arrived",
+   "published": "2026-12-08T23:15:18.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "1022b2f6c4a4",
+   "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+   "published": "2026-12-08T22:16:53.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "be9ca0c241da",
+   "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+   "published": "2026-12-08T21:46:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "9b39d9dd3d10",
+   "title": "TD Cowen’s Lance Vitanza: Bitcoin is BETTER Off After Quantum Test",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/td-cowens-lance-vitanza-bitcoin-is-better-off-after-quantum-test",
+   "published": "2026-12-08T21:30:19.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "cb588a93f3b8",
+   "title": "Jordi Visser: Bitcoin Isn’t Going to Zero, but Quantum Fear Will Hit Banks",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/jordi-visser-bitcoin-isnt-going-to-zero",
+   "published": "2026-12-08T20:46:31.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "846964b81ecc",
+   "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+   "published": "2026-12-08T20:36:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "88410c3e9b0d",
+   "title": "Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought the Dip at $41K",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/bitwises-bradley-duke-bitcoin-will-defeat-its-final-boss-investors-bought-the-dip-at-41k",
+   "published": "2026-12-08T20:30:06.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "4b0b4e56f723",
    "title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements",
@@ -22,11 +112,32 @@
    ]
   },
   {
+   "id": "6dd323d942f2",
+   "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+   "published": "2026-12-08T17:54:43.000Z",
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  {
    "id": "85d08ed19180",
    "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
    "published": "2026-12-08T17:01:59.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d81cdb2bcd9a",
+   "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+   "published": "2026-12-08T16:17:19.000Z",
    "coins": [
     "BTC"
    ]
@@ -103,11 +214,31 @@
    ]
   },
   {
+   "id": "4f250e2e7585",
+   "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
+   "published": "2026-12-08T13:18:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
    "id": "d73806c0f9f2",
    "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
    "source": "The Block",
    "link": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
    "published": "2026-12-08T13:10:21.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "080b528021c7",
+   "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
+   "published": "2026-12-08T10:52:16.000Z",
    "coins": [
     "BTC"
    ]
@@ -168,136 +299,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
    "published": "2026-12-08T05:57:10.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "7c5ee952fb87",
-   "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
-   "published": "2026-12-08T05:40:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "a887c60175fd",
-   "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
-   "published": "2026-12-08T05:11:37.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b8e59726c728",
-   "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T04:57:35.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "ba53fe8eee41",
-   "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-08T00:57:41.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "9f8a6df8d0cf",
-   "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-   "published": "2026-12-07T22:31:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "fa954def6dd4",
-   "title": "Satoshi’s Fortune & Bitcoin’s Post-Quantum Debate",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/satoshis-fortune-bitcoins-post-quantum-debate",
-   "published": "2026-12-07T22:30:35.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "a1275f61da86",
-   "title": "Bitcoin treasury firms split on strategy amid market downturn",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T22:18:21.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8ba3c12399eb",
-   "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T21:21:48.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "60cd32454349",
-   "title": "Coinbase Gives $1 Million to Localhost Research for Quantum-Resistant Bitcoin Signatures",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/coinbase-gives-million-quantum-resistant",
-   "published": "2026-12-07T21:10:16.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "c0622d0a7f8e",
-   "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-   "published": "2026-12-07T20:33:41.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "86c6821c580a",
-   "title": "Rob Hamilton: Why Freezing Satoshi’s Coins Would be a Mistake",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/rob-hamilton-why-freezing-satoshis-coins-would-be-a-mistake",
-   "published": "2026-12-07T20:15:01.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "90e76ccf1596",
-   "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T19:56:18.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "605043037834",
-   "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-   "published": "2026-12-07T19:33:43.000Z",
    "coins": [
     "BTC"
    ]
