@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-09T18:52:36.938Z",
+ "updated": "2026-12-10T08:00:33.354Z",
  "items": [
+  {
+   "id": "a7ed009e1307",
+   "title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
+   "published": "2026-12-10T05:20:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "657cc38d4c17",
+   "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next",
+   "published": "2026-12-09T23:48:43.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "256ecdd7629c",
+   "title": "Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages",
+   "published": "2026-12-09T21:55:13.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d4e364af7dfb",
+   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+   "published": "2026-12-09T20:46:04.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "a89b25936e3a",
+   "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+   "published": "2026-12-09T20:23:39.000Z",
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  {
+   "id": "b6f03888ee4e",
+   "title": "CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
+   "published": "2026-12-09T19:41:09.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "bd97dcfe22fb",
+   "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+   "published": "2026-12-09T19:10:07.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "aaf9e00e3794",
+   "title": "Why Satoshi’s Coins Should NEVER Be Frozen | David Bailey",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/why-satoshis-coins-should-never-be-frozen-david-bailey",
+   "published": "2026-12-09T19:05:29.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "86d887ad19fc",
    "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
@@ -112,6 +193,16 @@
    ]
   },
   {
+   "id": "ffe429b9af49",
+   "title": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T13:30:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
    "id": "467df1568ee3",
    "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
    "source": "Cointelegraph",
@@ -207,96 +298,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
    "published": "2026-12-09T05:25:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "00c365475d2b",
-   "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
-   "published": "2026-12-09T04:14:28.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8f198aa7b627",
-   "title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
-   "published": "2026-12-08T23:23:58.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b44c1533ce08",
-   "title": "Bitcoin: The Whales Have Arrived",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/bitcoin-the-whales-have-arrived",
-   "published": "2026-12-08T23:15:18.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "1022b2f6c4a4",
-   "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
-   "published": "2026-12-08T22:16:53.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "be9ca0c241da",
-   "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
-   "published": "2026-12-08T21:46:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "9b39d9dd3d10",
-   "title": "TD Cowen’s Lance Vitanza: Bitcoin is BETTER Off After Quantum Test",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/td-cowens-lance-vitanza-bitcoin-is-better-off-after-quantum-test",
-   "published": "2026-12-08T21:30:19.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "cb588a93f3b8",
-   "title": "Jordi Visser: Bitcoin Isn’t Going to Zero, but Quantum Fear Will Hit Banks",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/jordi-visser-bitcoin-isnt-going-to-zero",
-   "published": "2026-12-08T20:46:31.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "846964b81ecc",
-   "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
-   "published": "2026-12-08T20:36:02.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "88410c3e9b0d",
-   "title": "Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought the Dip at $41K",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/bitwises-bradley-duke-bitcoin-will-defeat-its-final-boss-investors-bought-the-dip-at-41k",
-   "published": "2026-12-08T20:30:06.000Z",
    "coins": [
     "BTC"
    ]
