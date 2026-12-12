@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-11T16:54:57.685Z",
+ "updated": "2026-12-12T08:33:11.837Z",
  "items": [
+  {
+   "id": "68487df452e5",
+   "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+   "published": "2026-12-12T05:40:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "bee4fa168f1b",
+   "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+   "published": "2026-12-11T18:39:21.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "efcae0c28f26",
+   "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+   "published": "2026-12-11T17:51:22.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "a559374cc1ad",
+   "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-11T17:43:44.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "63af67007a03",
+   "title": "Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/bitcoins-quantum-fix-could-be-coded-in-weeks-consensus-will-take-longer",
+   "published": "2026-12-11T17:30:21.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "5a05d30b15d8",
+   "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
+   "published": "2026-12-11T17:15:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "e6e3392309cc",
+   "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+   "published": "2026-12-11T17:00:11.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "0974e64d2fce",
    "title": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff",
@@ -229,76 +299,6 @@
    "published": "2026-12-10T18:41:19.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "d3a93b851a55",
-   "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
-   "published": "2026-12-10T18:36:04.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "43c499a214ad",
-   "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
-   "published": "2026-12-10T17:46:30.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "28a532c2bfcb",
-   "title": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244",
-   "published": "2026-12-10T17:15:02.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "71edeaeaf1fc",
-   "title": "AJ Scaramucci: Bitcoin & the Singularity Supercycle",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/aj-scaramucci-bitcoin-the-singularity-supercycle",
-   "published": "2026-12-10T17:00:07.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "50205b2c35ae",
-   "title": "Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
-   "published": "2026-12-10T16:58:31.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "5e74595cdddf",
-   "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-10T16:45:07.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "86e3148864ff",
-   "title": "Remixpoint Approves Up to ¥500 Million More Bitcoin, Funded With Surplus Cash",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/remixpoint-approves-million-more-bitcoin",
-   "published": "2026-12-10T16:03:59.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
