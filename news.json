@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-13T13:46:53.881Z",
+ "updated": "2026-12-14T04:39:48.160Z",
  "items": [
+  {
+   "id": "49319afbd289",
+   "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+   "published": "2026-12-14T04:34:37.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "2743f3da33ba",
+   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-14T02:25:13.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "9f9bbad97d99",
+   "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-14T00:02:43.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "1cc9bc6d95ba",
+   "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+   "published": "2026-12-13T19:49:19.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "9794018c1516",
    "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
@@ -47,126 +87,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
    "published": "2026-12-12T05:40:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "bee4fa168f1b",
-   "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
-   "published": "2026-12-11T18:39:21.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "efcae0c28f26",
-   "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
-   "published": "2026-12-11T17:51:22.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "a559374cc1ad",
-   "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T17:43:44.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "63af67007a03",
-   "title": "Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/bitcoins-quantum-fix-could-be-coded-in-weeks-consensus-will-take-longer",
-   "published": "2026-12-11T17:30:21.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "5a05d30b15d8",
-   "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
-   "published": "2026-12-11T17:15:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "e6e3392309cc",
-   "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
-   "published": "2026-12-11T17:00:11.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0974e64d2fce",
-   "title": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
-   "published": "2026-12-11T16:15:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "c8d3dd399263",
-   "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
-   "published": "2026-12-11T15:39:24.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0a21a9ab173c",
-   "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-   "published": "2026-12-11T15:03:37.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d6036b11fd37",
-   "title": "Block (XYZ) Speeds Up Post-Quantum Security Work, Says It Is Evaluating Bitcoin Developers’ Upgrade Design",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/block-xyz-speeds-up-post-quantum",
-   "published": "2026-12-11T14:55:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d7b41d0a010f",
-   "title": "Ledger Confirms Flaw in Older Bitcoin App Can Expose Taproot Keys, Galaxy Says 1,211 BTC At Risk",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
-   "published": "2026-12-11T14:26:59.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b2e419e4bd08",
-   "title": "Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-below-47000",
-   "published": "2026-12-11T14:01:22.000Z",
    "coins": [
     "BTC"
    ]
