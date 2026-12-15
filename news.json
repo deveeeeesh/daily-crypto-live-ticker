@@ -1,6 +1,196 @@
 {
- "updated": "2026-12-14T21:38:17.303Z",
+ "updated": "2026-12-15T15:42:09.352Z",
  "items": [
+  {
+   "id": "784a678ce4c4",
+   "title": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/ledger-traces-bitcoin-taproot-flaw",
+   "published": "2026-12-15T14:05:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "b09a09951335",
+   "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+   "published": "2026-12-15T13:59:32.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "21d21d4a82d6",
+   "title": "Morning Minute: Will Clavicular Save Bitcoin?",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
+   "published": "2026-12-15T13:38:39.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d308f9bb213c",
+   "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
+   "published": "2026-12-15T13:35:02.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "04b0ec8e905c",
+   "title": "Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/bitcoin-price-drops-to-43629-overnight",
+   "published": "2026-12-15T12:49:34.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "802d6a1e530b",
+   "title": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
+   "published": "2026-12-15T12:03:46.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "024e98946a43",
+   "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+   "published": "2026-12-15T11:50:46.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "ccb7f7327380",
+   "title": "Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
+   "published": "2026-12-15T11:05:02.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "3ef8b9a57461",
+   "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
+   "published": "2026-12-15T10:40:27.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "e6cfe0d29a4c",
+   "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
+   "published": "2026-12-15T08:38:32.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "6d455d87cfff",
+   "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T07:49:13.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "3c02fab440b0",
+   "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+   "published": "2026-12-15T07:20:59.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "e8fc36b120b8",
+   "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T05:38:11.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "00e02c14f8cc",
+   "title": "Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359",
+   "published": "2026-12-15T05:11:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "89d371387ef4",
+   "title": "Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/strategy-mstr-and-strive-asst-sink",
+   "published": "2026-12-14T23:22:07.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "85df040b23a4",
+   "title": "Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000",
+   "published": "2026-12-14T23:10:24.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "8fb4f6009f3d",
+   "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
+   "published": "2026-12-14T22:36:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "fed7b8060e31",
+   "title": "Bloomberg Analyst Who Called Bitcoin’s 50% Crash: The Stock Market is Next",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/bloomberg-analyst-who-called-bitcoins-50-crash-the-stock-market-is-next",
+   "published": "2026-12-14T22:30:01.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "8e8268168ee0",
+   "title": "Bitcoin: Crashing Upward",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/bitcoin-crashing-upward",
+   "published": "2026-12-14T21:30:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "cd7e36d072e1",
    "title": "Peter Schiff Debates Bitcoin’s Post-Quantum Future",
@@ -45,7 +235,7 @@
    "id": "00072031c2eb",
    "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
    "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
    "published": "2026-12-14T17:27:42.000Z",
    "coins": [
     "BTC"
@@ -107,136 +297,6 @@
    "source": "Bitcoin Magazine",
    "link": "https://bitcoinmagazine.com/news/david-chaum-releases-quantum-proof",
    "published": "2026-12-14T14:15:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8f21fe66f6a6",
-   "title": "Strategy (MSTR) Buys 500 Bitcoin at $47,590, Spends $307M on STRC Buybacks",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/strategy-mstr-buys-500-bitcoin-at-47590",
-   "published": "2026-12-14T13:31:21.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8dcfe54e9b61",
-   "title": "Bitcoin Price Falls Back Below $47,000 After First Weekly Gain in 10 Weeks",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-back-below-47000",
-   "published": "2026-12-14T13:28:52.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "7bed04ac98aa",
-   "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
-   "published": "2026-12-14T13:28:36.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "a5571655090e",
-   "title": "‘Dots don’t panic’: Michael Saylor’s Strategy acquires another 500 bitcoin for $24 million as BTC ends nine-week losing streak",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132",
-   "published": "2026-12-14T13:08:05.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8c8c57245e65",
-   "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T11:49:54.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "841f45f031ae",
-   "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
-   "published": "2026-12-14T11:28:37.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "6eb45b179ca4",
-   "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
-   "published": "2026-12-14T11:08:52.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "89c953350d6f",
-   "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T08:13:59.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "354e47ea8272",
-   "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T07:36:02.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "49319afbd289",
-   "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
-   "published": "2026-12-14T04:34:37.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2743f3da33ba",
-   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T02:25:13.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "9f9bbad97d99",
-   "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T00:02:43.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "1cc9bc6d95ba",
-   "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
-   "published": "2026-12-13T19:49:19.000Z",
    "coins": [
     "BTC"
    ]
