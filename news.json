@@ -1,6 +1,147 @@
 {
- "updated": "2026-12-15T15:42:09.352Z",
+ "updated": "2026-12-16T07:29:46.567Z",
  "items": [
+  {
+   "id": "6b86dc36e129",
+   "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
+   "published": "2026-12-16T05:40:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "75ac3578265d",
+   "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T01:55:33.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "bf8b155abcd9",
+   "title": "Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/yale-cryptographer-reveals-new-method-to-make-your-bitcoin-quantum-safe",
+   "published": "2026-12-15T23:00:52.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d17e4aa688fc",
+   "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T22:02:20.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "84fb0918a6da",
+   "title": "Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets",
+   "published": "2026-12-15T20:00:53.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "5b123f6439d5",
+   "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T19:10:43.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "3e080791ba6a",
+   "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+   "published": "2026-12-15T18:16:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "8691ec459e11",
+   "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-15T18:03:32.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "3254a0ee5ee0",
+   "title": "Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins",
+   "published": "2026-12-15T17:36:07.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "cc8c7c371b26",
+   "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+   "published": "2026-12-15T17:29:27.000Z",
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  {
+   "id": "67f127671c05",
+   "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
+   "published": "2026-12-15T17:15:36.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "70b5d421f1be",
+   "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+   "published": "2026-12-15T16:05:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d748173cca4b",
+   "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+   "published": "2026-12-15T15:54:09.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "89e95c434c37",
+   "title": "Bloomberg’s McGlone Calls Bitcoin a ‘Complete Stock Puppet,’ Warns $10,000 Is Next",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/bloombergs-mike-mcglone-calls-stock-slide",
+   "published": "2026-12-15T15:46:44.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "784a678ce4c4",
    "title": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
@@ -157,146 +298,6 @@
    "source": "Bitcoin Magazine",
    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000",
    "published": "2026-12-14T23:10:24.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8fb4f6009f3d",
-   "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
-   "published": "2026-12-14T22:36:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "fed7b8060e31",
-   "title": "Bloomberg Analyst Who Called Bitcoin’s 50% Crash: The Stock Market is Next",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/bloomberg-analyst-who-called-bitcoins-50-crash-the-stock-market-is-next",
-   "published": "2026-12-14T22:30:01.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8e8268168ee0",
-   "title": "Bitcoin: Crashing Upward",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/bitcoin-crashing-upward",
-   "published": "2026-12-14T21:30:02.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "cd7e36d072e1",
-   "title": "Peter Schiff Debates Bitcoin’s Post-Quantum Future",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/peter-schiff-debates-bitcoins-post-quantum-future",
-   "published": "2026-12-14T20:50:38.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "3a32328c77b1",
-   "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
-   "published": "2026-12-14T19:36:04.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "29400dfa4896",
-   "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
-   "published": "2026-12-14T17:46:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8b122ae1f765",
-   "title": "Jack Mallers pushes back against freezing Satoshi’s bitcoin: ‘We do not confiscate people’s property’",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324",
-   "published": "2026-12-14T17:40:15.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "00072031c2eb",
-   "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-14T17:27:42.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "df7751675488",
-   "title": "Bitget Unveils Post-Quantum Roadmap to Move Cold-Storage Bitcoin by Year-End",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/bitget-unveils-post-quantum-roadmap",
-   "published": "2026-12-14T16:55:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b1a9f0ae8c75",
-   "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
-   "published": "2026-12-14T16:23:12.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2adc248f61da",
-   "title": "Crypto exchange Kraken launches onchain USDC loans backed by bitcoin",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
-   "published": "2026-12-14T15:16:32.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "f19f5c51ef1f",
-   "title": "Tom Lee says risk-asset selloff is ‘largely behind us’ as Bitmine buys another 7,578 ETH, repurchases $121M in shares",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
-   "published": "2026-12-14T14:39:11.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "ee14f19a4bc0",
-   "title": "Strive (ASST) Buys 99 Bitcoin at $50,327, Lifting Holdings to 44,310 BTC",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/strive-asst-buys-99-bitcoin-at-50327",
-   "published": "2026-12-14T14:31:50.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "c66bef16b8f0",
-   "title": "David Chaum Releases Q-Proof, a Post-Quantum Shadow Key for Bitcoin That Needs No Fork",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/david-chaum-releases-quantum-proof",
-   "published": "2026-12-14T14:15:00.000Z",
    "coins": [
     "BTC"
    ]
