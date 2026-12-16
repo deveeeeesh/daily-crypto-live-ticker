@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-16T07:29:46.567Z",
+ "updated": "2026-12-16T18:15:34.968Z",
  "items": [
+  {
+   "id": "b3ad49b03100",
+   "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+   "published": "2026-12-16T18:12:13.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "11d911bdf1bd",
+   "title": "Why Bitcoin is The Cybersecurity Highground",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/why-bitcoin-is-the-cybersecurity-highground",
+   "published": "2026-12-16T17:30:18.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "878d9bcc877e",
+   "title": "AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
+   "published": "2026-12-16T16:44:54.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "a47097227795",
+   "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T16:24:15.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "4292bc0a9fae",
+   "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+   "published": "2026-12-16T16:18:09.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "c264b9227d43",
+   "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+   "published": "2026-12-16T15:15:50.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "7b0dd614321f",
+   "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
+   "published": "2026-12-16T14:07:18.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "b58ef3a9699e",
+   "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+   "published": "2026-12-16T13:55:46.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "55342d9be4a5",
+   "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T13:15:00.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "b2eac14f6bdc",
+   "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T13:05:34.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "6333b704e67e",
+   "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T10:05:34.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "26a37b120183",
+   "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-16T08:43:09.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "6b86dc36e129",
    "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
@@ -180,126 +300,6 @@
    "published": "2026-12-15T13:35:02.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "04b0ec8e905c",
-   "title": "Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/bitcoin-price-drops-to-43629-overnight",
-   "published": "2026-12-15T12:49:34.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "802d6a1e530b",
-   "title": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
-   "published": "2026-12-15T12:03:46.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "024e98946a43",
-   "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
-   "published": "2026-12-15T11:50:46.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "ccb7f7327380",
-   "title": "Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
-   "published": "2026-12-15T11:05:02.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "3ef8b9a57461",
-   "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
-   "published": "2026-12-15T10:40:27.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "e6cfe0d29a4c",
-   "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
-   "published": "2026-12-15T08:38:32.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "6d455d87cfff",
-   "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T07:49:13.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "3c02fab440b0",
-   "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
-   "published": "2026-12-15T07:20:59.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "e8fc36b120b8",
-   "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-15T05:38:11.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "00e02c14f8cc",
-   "title": "Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359",
-   "published": "2026-12-15T05:11:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "89d371387ef4",
-   "title": "Strategy (MSTR) and Strive (ASST) Sink as Bitcoin-Linked Stocks Close at New Lows",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/strategy-mstr-and-strive-asst-sink",
-   "published": "2026-12-14T23:22:07.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "85df040b23a4",
-   "title": "Bitcoin Price Falls to $45,000 in Evening Selloff, Erasing Last Week’s Gain",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000",
-   "published": "2026-12-14T23:10:24.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
