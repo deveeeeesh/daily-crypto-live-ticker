@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T00:13:33.295Z",
+ "updated": "2026-12-17T05:58:35.959Z",
  "items": [
+  {
+   "id": "0d36a62c88c3",
+   "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+   "published": "2026-12-17T04:35:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "018492abd366",
    "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
@@ -288,16 +298,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
    "published": "2026-12-15T15:54:09.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "89e95c434c37",
-   "title": "Bloomberg’s McGlone Calls Bitcoin a ‘Complete Stock Puppet,’ Warns $10,000 Is Next",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/bloombergs-mike-mcglone-calls-stock-slide",
-   "published": "2026-12-15T15:46:44.000Z",
    "coins": [
     "BTC"
    ]
