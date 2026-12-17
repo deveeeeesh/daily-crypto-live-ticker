@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-16T18:15:34.968Z",
+ "updated": "2026-12-17T00:13:33.295Z",
  "items": [
+  {
+   "id": "018492abd366",
+   "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
+   "published": "2026-12-16T21:30:12.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "5955f60a605a",
+   "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
+   "published": "2026-12-16T21:00:20.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "88b2461c462e",
+   "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+   "published": "2026-12-16T20:36:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "073e648fb678",
+   "title": "Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event",
+   "published": "2026-12-16T20:10:37.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "b3ad49b03100",
    "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
@@ -260,46 +300,6 @@
    "published": "2026-12-15T15:46:44.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "784a678ce4c4",
-   "title": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/ledger-traces-bitcoin-taproot-flaw",
-   "published": "2026-12-15T14:05:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b09a09951335",
-   "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
-   "published": "2026-12-15T13:59:32.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "21d21d4a82d6",
-   "title": "Morning Minute: Will Clavicular Save Bitcoin?",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
-   "published": "2026-12-15T13:38:39.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d308f9bb213c",
-   "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
-   "published": "2026-12-15T13:35:02.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
