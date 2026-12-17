@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-17T18:02:59.051Z",
+ "updated": "2026-12-17T21:58:30.988Z",
  "items": [
+  {
+   "id": "ab21e4fb334f",
+   "title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
+   "published": "2026-12-17T20:35:38.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "c586f19ff90e",
+   "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+   "published": "2026-12-17T20:22:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "18296c0436af",
+   "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+   "published": "2026-12-17T20:05:41.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d6d7e38c4b4b",
+   "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T20:05:06.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "a60a99c3f839",
+   "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
+   "published": "2026-12-17T19:19:08.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "c23f8bf8329c",
+   "title": "Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block",
+   "published": "2026-12-17T19:09:08.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "7b1d98274946",
+   "title": "Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
+   "published": "2026-12-17T18:35:29.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d5fa2cd15b4a",
+   "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+   "published": "2026-12-17T18:01:58.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "298340ee7533",
    "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
@@ -220,86 +300,6 @@
    "published": "2026-12-16T18:12:13.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "11d911bdf1bd",
-   "title": "Why Bitcoin is The Cybersecurity Highground",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/why-bitcoin-is-the-cybersecurity-highground",
-   "published": "2026-12-16T17:30:18.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "878d9bcc877e",
-   "title": "AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
-   "published": "2026-12-16T16:44:54.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "a47097227795",
-   "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T16:24:15.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "4292bc0a9fae",
-   "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-   "published": "2026-12-16T16:18:09.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "c264b9227d43",
-   "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
-   "published": "2026-12-16T15:15:50.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "7b0dd614321f",
-   "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
-   "published": "2026-12-16T14:07:18.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b58ef3a9699e",
-   "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
-   "published": "2026-12-16T13:55:46.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "55342d9be4a5",
-   "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T13:15:00.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
