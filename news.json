@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T05:58:35.959Z",
+ "updated": "2026-12-17T12:37:13.006Z",
  "items": [
+  {
+   "id": "e0c9fe0269b6",
+   "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-17T08:17:35.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "0d36a62c88c3",
    "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
@@ -288,16 +298,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
    "published": "2026-12-15T16:05:02.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d748173cca4b",
-   "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
-   "published": "2026-12-15T15:54:09.000Z",
    "coins": [
     "BTC"
    ]
