@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-18T18:16:04.072Z",
+ "updated": "2026-12-18T22:06:29.170Z",
  "items": [
+  {
+   "id": "661e7df0338b",
+   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-18T21:09:22.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "7ce1d1c3417f",
+   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+   "published": "2026-12-18T19:36:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "8f23797d020c",
+   "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
+   "published": "2026-12-18T19:16:12.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "bc6705012410",
    "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
@@ -268,36 +298,6 @@
    "source": "Bitcoin Magazine",
    "link": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
    "published": "2026-12-17T18:35:29.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d5fa2cd15b4a",
-   "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
-   "published": "2026-12-17T18:01:58.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "298340ee7533",
-   "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T17:35:38.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "1a2ad192785d",
-   "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-   "published": "2026-12-17T17:00:00.000Z",
    "coins": [
     "BTC"
    ]
