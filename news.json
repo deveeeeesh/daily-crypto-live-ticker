@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-18T01:17:01.364Z",
+ "updated": "2026-12-18T06:44:31.653Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-18T06:00:00.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "10e128228e41",
+   "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+   "published": "2026-12-18T05:40:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "2f27993b68b5",
+   "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+   "published": "2026-12-18T04:44:13.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "2738d5d82c2b",
    "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
@@ -268,36 +298,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
    "published": "2026-12-17T08:17:35.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0d36a62c88c3",
-   "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
-   "published": "2026-12-17T04:35:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "018492abd366",
-   "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
-   "published": "2026-12-16T21:30:12.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "5955f60a605a",
-   "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
-   "published": "2026-12-16T21:00:20.000Z",
    "coins": [
     "BTC"
    ]
