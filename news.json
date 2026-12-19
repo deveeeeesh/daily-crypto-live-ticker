@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:15:41.806Z",
+ "updated": "2026-12-19T20:18:30.912Z",
  "items": [
   {
    "id": "fbe6532d3412",
@@ -268,36 +268,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
    "published": "2026-12-17T20:22:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "18296c0436af",
-   "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-   "published": "2026-12-17T20:05:41.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d6d7e38c4b4b",
-   "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-17T20:05:06.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "a60a99c3f839",
-   "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
-   "published": "2026-12-17T19:19:08.000Z",
    "coins": [
     "BTC"
    ]
