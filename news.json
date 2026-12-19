@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-19T06:19:55.695Z",
+ "updated": "2026-12-19T17:15:41.806Z",
  "items": [
+  {
+   "id": "fbe6532d3412",
+   "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+   "published": "2026-12-19T16:00:11.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "489339f6865e",
    "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
@@ -288,16 +298,6 @@
    "source": "Bitcoin Magazine",
    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
    "published": "2026-12-17T19:19:08.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "c23f8bf8329c",
-   "title": "Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block",
-   "published": "2026-12-17T19:09:08.000Z",
    "coins": [
     "BTC"
    ]
