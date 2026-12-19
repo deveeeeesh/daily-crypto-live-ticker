@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-19T01:13:05.901Z",
+ "updated": "2026-12-19T06:19:55.695Z",
  "items": [
+  {
+   "id": "489339f6865e",
+   "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+   "published": "2026-12-19T05:30:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -288,16 +298,6 @@
    "source": "Bitcoin Magazine",
    "link": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block",
    "published": "2026-12-17T19:09:08.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "7b1d98274946",
-   "title": "Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
-   "published": "2026-12-17T18:35:29.000Z",
    "coins": [
     "BTC"
    ]
