@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-20T07:41:18.509Z",
+ "updated": "2026-12-20T13:49:22.916Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-20T12:15:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "56b9cd8094f9",
+   "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-20T09:05:00.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "9d67b57ac65e",
+   "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-20T07:43:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "fbe6532d3412",
    "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
@@ -17,16 +47,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
    "published": "2026-12-19T05:30:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T21:58:56.000Z",
    "coins": [
     "BTC"
    ]
@@ -137,56 +157,6 @@
    "source": "Bitcoin Magazine",
    "link": "https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish",
    "published": "2026-12-18T13:54:50.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "c63b7670f4a2",
-   "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-   "published": "2026-12-18T12:55:58.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "a0599b7ee2eb",
-   "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T12:00:07.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "e958ebfb748c",
-   "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-   "published": "2026-12-18T11:40:30.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "4677720d479c",
-   "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
-   "published": "2026-12-18T10:42:08.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "20c208987813",
-   "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T09:54:19.000Z",
    "coins": [
     "BTC"
    ]
