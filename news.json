@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:11:36.253Z",
+ "updated": "2026-12-20T01:57:58.931Z",
  "items": [
   {
    "id": "fbe6532d3412",
@@ -218,16 +218,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
    "published": "2026-12-18T04:44:13.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2738d5d82c2b",
-   "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T00:18:02.000Z",
    "coins": [
     "BTC"
    ]
