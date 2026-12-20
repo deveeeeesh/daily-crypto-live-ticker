@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:57:58.931Z",
+ "updated": "2026-12-20T07:41:18.509Z",
  "items": [
   {
    "id": "fbe6532d3412",
@@ -187,37 +187,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
    "published": "2026-12-18T09:54:19.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "4dd8927260a0",
-   "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T07:24:15.000Z",
-   "coins": [
-    "BTC",
-    "ETH"
-   ]
-  },
-  {
-   "id": "10e128228e41",
-   "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-   "published": "2026-12-18T05:40:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2f27993b68b5",
-   "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
-   "published": "2026-12-18T04:44:13.000Z",
    "coins": [
     "BTC"
    ]
