@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:49:22.916Z",
+ "updated": "2026-12-20T17:58:45.207Z",
  "items": [
   {
    "id": "99462c0b12ea",
@@ -77,86 +77,6 @@
    "source": "Bitcoin Magazine",
    "link": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
    "published": "2026-12-18T19:16:12.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "bc6705012410",
-   "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T17:40:44.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "dc4f5dba6135",
-   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-   "published": "2026-12-18T17:08:44.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b3af65a9a798",
-   "title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
-   "published": "2026-12-18T16:55:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "dad0a9fd81ca",
-   "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
-   "published": "2026-12-18T16:53:55.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "4bf7bfbb86b2",
-   "title": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
-   "published": "2026-12-18T16:30:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "4b977609a078",
-   "title": "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying",
-   "published": "2026-12-18T14:49:21.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "37c7b4bc675b",
-   "title": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
-   "published": "2026-12-18T14:03:57.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "be6b90a7393b",
-   "title": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish",
-   "published": "2026-12-18T13:54:50.000Z",
    "coins": [
     "BTC"
    ]
