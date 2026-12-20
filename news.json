@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-20T17:58:45.207Z",
+ "updated": "2026-12-20T21:15:44.022Z",
  "items": [
+  {
+   "id": "035325c7ba53",
+   "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-20T19:00:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "2f1fdbf0a04a",
+   "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+   "published": "2026-12-20T18:12:08.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
@@ -57,26 +77,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
    "published": "2026-12-18T21:09:22.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "7ce1d1c3417f",
-   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-   "published": "2026-12-18T19:36:02.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "8f23797d020c",
-   "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
-   "published": "2026-12-18T19:16:12.000Z",
    "coins": [
     "BTC"
    ]
