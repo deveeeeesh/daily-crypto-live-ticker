@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-20T21:15:44.022Z",
+ "updated": "2026-12-21T14:57:37.218Z",
  "items": [
+  {
+   "id": "33e62663076f",
+   "title": "Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/strive-asst-buys-40-bitcoin-for-million",
+   "published": "2026-12-21T14:55:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "68ea63b1385b",
+   "title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+   "published": "2026-12-21T14:40:32.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "2d115a91b0bc",
+   "title": "Bitcoin Price Falls Below $45,000 as Weekend Rally Fades",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend",
+   "published": "2026-12-21T14:33:30.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "f3f894a7b525",
+   "title": "Strategy (MSTR) Buys 1,500 Bitcoin at $45,551, Tripling Last Week’s Purchase",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551",
+   "published": "2026-12-21T14:29:54.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "d5e48b13438a",
+   "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+   "published": "2026-12-21T14:28:41.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-21T14:08:40.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "c19c865cfe71",
+   "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+   "published": "2026-12-21T13:35:36.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "8f66cc4d93e0",
+   "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-21T13:28:07.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "c899c7c583f3",
+   "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+   "published": "2026-12-21T13:27:48.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "bb1fb4c15a63",
+   "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+   "published": "2026-12-21T13:01:10.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "28be64d9df6e",
+   "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-21T10:08:20.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "1146d1c11799",
+   "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+   "published": "2026-12-21T08:26:17.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "035325c7ba53",
    "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
@@ -22,11 +142,11 @@
    ]
   },
   {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-20T12:15:00.000Z",
+   "id": "8eda1a2a86d5",
+   "title": "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/ariel-deschapell-bitcoin-stands-apart-as-banks-face-ai-hacking-onslaught",
+   "published": "2026-12-20T16:00:13.000Z",
    "coins": [
     "BTC"
    ]
@@ -57,26 +177,6 @@
    "source": "Bitcoin Magazine",
    "link": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
    "published": "2026-12-19T16:00:11.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "489339f6865e",
-   "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
-   "published": "2026-12-19T05:30:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "661e7df0338b",
-   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T21:09:22.000Z",
    "coins": [
     "BTC"
    ]
