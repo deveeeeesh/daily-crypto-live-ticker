@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-21T14:57:37.218Z",
+ "updated": "2026-12-21T22:23:43.243Z",
  "items": [
+  {
+   "id": "0468b936e449",
+   "title": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
+   "published": "2026-12-21T21:00:24.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "76a60b556dda",
+   "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-21T18:26:41.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "415651f69847",
+   "title": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap",
+   "published": "2026-12-21T17:51:41.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "b55c5dc46f7c",
+   "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-21T17:42:56.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "f82e095a72ef",
+   "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-21T16:48:15.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "0a2e88852aba",
+   "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
+   "published": "2026-12-21T15:57:35.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "1f3112439822",
+   "title": "Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds",
+   "published": "2026-12-21T15:45:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "33e62663076f",
    "title": "Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC",
@@ -167,16 +237,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
    "published": "2026-12-20T07:43:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "fbe6532d3412",
-   "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
-   "published": "2026-12-19T16:00:11.000Z",
    "coins": [
     "BTC"
    ]
