@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-23T16:40:48.909Z",
+ "updated": "2026-12-23T21:37:32.627Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-23T21:19:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "2a8957691bde",
+   "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+   "published": "2026-12-23T21:01:03.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "02cbe55f136b",
+   "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+   "published": "2026-12-23T20:01:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "3d12bc8cabfc",
+   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-23T17:40:18.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "2ebb7389661d",
+   "title": "Bitcoin’s Attention Vacuum",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
+   "published": "2026-12-23T17:27:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "b79cac9f5339",
+   "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+   "published": "2026-12-23T17:15:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "19e29117a10f",
+   "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
+   "published": "2026-12-23T16:46:36.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "19fa07f1affd",
    "title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat",
@@ -87,16 +157,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
    "published": "2026-12-23T06:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-23T05:57:22.000Z",
    "coins": [
     "BTC"
    ]
@@ -239,67 +299,6 @@
    "published": "2026-12-22T13:06:49.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "7fa40f6391ed",
-   "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T12:01:57.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "204ac2a51e51",
-   "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T11:40:44.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "ebb001ade6e1",
-   "title": "Eclipse announces wind-down 2 years after mainnet launch",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T10:53:12.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "326268420f0b",
-   "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-22T10:14:15.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "51ca26599458",
-   "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-   "published": "2026-12-22T04:45:00.000Z",
-   "coins": [
-    "BTC",
-    "ETH"
-   ]
-  },
-  {
-   "id": "7d20244a07f3",
-   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
-   "published": "2026-12-22T00:45:45.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
