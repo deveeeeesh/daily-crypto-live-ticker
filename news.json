@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-23T02:43:34.089Z",
+ "updated": "2026-12-23T09:10:40.678Z",
  "items": [
+  {
+   "id": "dbe3cb37f796",
+   "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+   "source": "The Block",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+   "published": "2026-12-23T06:00:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "da881aac9b44",
    "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
@@ -288,16 +298,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
    "published": "2026-12-21T15:57:35.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "1f3112439822",
-   "title": "Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds",
-   "published": "2026-12-21T15:45:00.000Z",
    "coins": [
     "BTC"
    ]
