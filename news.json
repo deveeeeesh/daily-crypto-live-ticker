@@ -1,12 +1,32 @@
 {
- "updated": "2026-12-24T08:08:14.949Z",
+ "updated": "2026-12-24T15:39:20.927Z",
  "items": [
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-24T06:00:00.000Z",
+   "published": "2026-12-24T13:25:01.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "3c9536d72a3f",
+   "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-24T12:24:16.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "1a68412e977c",
+   "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-24T09:08:08.000Z",
    "coins": [
     "BTC"
    ]
@@ -277,26 +297,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
    "published": "2026-12-22T17:15:35.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "37b272247354",
-   "title": "South Korea’s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all",
-   "published": "2026-12-22T16:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "26693c45f42a",
-   "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
-   "published": "2026-12-22T15:18:13.000Z",
    "coins": [
     "BTC"
    ]
