@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-24T01:52:08.873Z",
+ "updated": "2026-12-24T08:08:14.949Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-24T06:00:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "515d36b3c110",
    "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
@@ -27,16 +37,6 @@
    "source": "Bitcoin Magazine",
    "link": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
    "published": "2026-12-23T21:25:11.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-23T21:19:00.000Z",
    "coins": [
     "BTC"
    ]
