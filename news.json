@@ -1,12 +1,42 @@
 {
- "updated": "2026-12-25T07:32:47.337Z",
+ "updated": "2026-12-25T15:08:32.594Z",
  "items": [
+  {
+   "id": "2d1d145117cf",
+   "title": "Bitcoin: The Fed Stole Christmas",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+   "published": "2026-12-25T14:00:05.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-25T06:00:00.000Z",
+   "published": "2026-12-25T13:33:38.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "5c8a80384a80",
+   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-25T09:42:25.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "4d36c329378f",
+   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-25T08:44:07.000Z",
    "coins": [
     "BTC"
    ]
@@ -157,76 +187,6 @@
    "source": "Bitcoin Magazine",
    "link": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
    "published": "2026-12-23T15:59:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "905513768b49",
-   "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
-   "published": "2026-12-23T14:55:49.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "57074e4b69eb",
-   "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-23T12:30:44.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "92893ab67667",
-   "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-23T11:46:08.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "2d1bb28e108c",
-   "title": "How to survive a merry little crypto interrogation this Christmas",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-23T11:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "58d7a5166672",
-   "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-   "published": "2026-12-23T10:43:50.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "830fae9f58f5",
-   "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-23T09:38:14.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "acc7d5cafe88",
-   "title": "New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond",
-   "published": "2026-12-23T09:32:00.000Z",
    "coins": [
     "BTC"
    ]
