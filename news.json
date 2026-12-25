@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-25T15:08:32.594Z",
+ "updated": "2026-12-25T20:30:59.874Z",
  "items": [
+  {
+   "id": "2d3dcb759090",
+   "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+   "published": "2026-12-25T19:01:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "78ae61690624",
+   "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-25T18:00:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "2d1d145117cf",
    "title": "Bitcoin: The Fed Stole Christmas",
@@ -129,66 +149,6 @@
    "published": "2026-12-23T21:01:03.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "02cbe55f136b",
-   "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-   "published": "2026-12-23T20:01:02.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "3d12bc8cabfc",
-   "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-23T17:40:18.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2ebb7389661d",
-   "title": "Bitcoin’s Attention Vacuum",
-   "source": "The Block",
-   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
-   "published": "2026-12-23T17:27:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b79cac9f5339",
-   "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
-   "published": "2026-12-23T17:15:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "19e29117a10f",
-   "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
-   "published": "2026-12-23T16:46:36.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "19fa07f1affd",
-   "title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
-   "published": "2026-12-23T15:59:00.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
