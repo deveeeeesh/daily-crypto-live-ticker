@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-25T20:30:59.874Z",
+ "updated": "2026-12-26T00:31:29.435Z",
  "items": [
+  {
+   "id": "c804f39114fc",
+   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-25T21:50:46.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "2d3dcb759090",
    "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
@@ -109,46 +119,6 @@
    "published": "2026-12-24T09:08:08.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "515d36b3c110",
-   "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
-   "published": "2026-12-23T23:15:20.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "9a2d1bde552d",
-   "title": "Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
-   "published": "2026-12-23T22:15:30.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "e38be7295ba5",
-   "title": "T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
-   "published": "2026-12-23T21:25:11.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2a8957691bde",
-   "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-   "published": "2026-12-23T21:01:03.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
