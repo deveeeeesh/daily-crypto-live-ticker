@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-27T22:54:47.466Z",
+ "updated": "2026-12-28T02:36:06.754Z",
  "items": [
+  {
+   "id": "ab65d1158115",
+   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-28T01:41:23.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "d8e119967e66",
    "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
@@ -67,16 +77,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
    "published": "2026-12-25T18:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2d1d145117cf",
-   "title": "Bitcoin: The Fed Stole Christmas",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
-   "published": "2026-12-25T14:00:05.000Z",
    "coins": [
     "BTC"
    ]
