@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-29T11:27:13.773Z",
+ "updated": "2026-12-29T18:59:42.732Z",
  "items": [
+  {
+   "id": "f4f2c1426051",
+   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T17:41:49.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "f596f92d0d61",
+   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T16:52:31.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "92c24111789f",
+   "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+   "published": "2026-12-29T16:34:37.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "de48c3045972",
+   "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+   "published": "2026-12-29T16:17:58.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "5e55d19767c9",
+   "title": "How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/business/how-bitcoin-backed-loans-and-sba-loans",
+   "published": "2026-12-29T14:30:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "52f88f35d574",
+   "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T13:46:45.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T13:28:28.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "b5ef2618ae51",
+   "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
+   "published": "2026-12-29T13:15:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "fd044149e161",
+   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T12:11:54.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "b886b6a4b348",
    "title": "Crypto’s biggest market winners and losers of 2026",
@@ -29,16 +119,6 @@
    "published": "2026-12-29T09:42:18.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T21:59:07.000Z",
-   "coins": [
-    "BTC"
    ]
   },
   {
@@ -207,36 +287,6 @@
    "source": "The Block",
    "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
    "published": "2026-12-27T21:20:35.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "c874f29d13ce",
-   "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-   "published": "2026-12-27T18:59:19.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "637dd178a5f5",
-   "title": "The West is building walls. Build your plan B first",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-27T14:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "b9cea03e5bbc",
-   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-27T12:00:00.000Z",
    "coins": [
     "BTC"
    ]
