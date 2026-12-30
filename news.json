@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-30T14:45:29.028Z",
+ "updated": "2026-12-30T20:55:44.513Z",
  "items": [
+  {
+   "id": "d80ff7e891d8",
+   "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T19:09:45.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "00574dc3df7b",
+   "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+   "published": "2026-12-30T17:01:02.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "771818250e4f",
+   "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T16:21:32.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "5a65e6bbf8cd",
+   "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
+   "published": "2026-12-30T15:40:48.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "a6cd7049651d",
+   "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
+   "published": "2026-12-30T14:46:11.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "0d2de7af46b4",
    "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
@@ -189,96 +239,6 @@
    "published": "2026-12-29T09:42:18.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "5f900a4846ea",
-   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T19:17:10.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0bc8753600c2",
-   "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
-   "published": "2026-12-28T17:50:47.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "ef5c03846357",
-   "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
-   "published": "2026-12-28T17:36:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "c8dfc09e4069",
-   "title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
-   "published": "2026-12-28T17:30:23.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "5555a0daef91",
-   "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
-   "published": "2026-12-28T16:58:01.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "536d098e56a3",
-   "title": "The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/print/the-global-issue-the-trust-protocol-how-kibera-is-building-a-bitcoin-economy-meant-to-outlive-its-founders",
-   "published": "2026-12-28T16:57:19.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "a750d199066e",
-   "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
-   "published": "2026-12-28T16:22:15.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d57acce849c3",
-   "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
-   "published": "2026-12-28T15:58:28.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d0d7002ff53b",
-   "title": "Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344",
-   "published": "2026-12-28T14:57:58.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
