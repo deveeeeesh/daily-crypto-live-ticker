@@ -1,12 +1,52 @@
 {
- "updated": "2026-12-30T06:50:13.598Z",
+ "updated": "2026-12-30T14:45:29.028Z",
  "items": [
+  {
+   "id": "0d2de7af46b4",
+   "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
+   "published": "2026-12-30T13:57:01.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "99462c0b12ea",
    "title": "Here’s what happened in crypto today",
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T06:00:00.000Z",
+   "published": "2026-12-30T13:20:30.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "29e0e22db099",
+   "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T13:03:00.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "887f1c4d4ef3",
+   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T11:44:23.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "24cea88a9ad5",
+   "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T11:00:00.000Z",
    "coins": [
     "BTC"
    ]
@@ -237,56 +277,6 @@
    "source": "Bitcoin Magazine",
    "link": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344",
    "published": "2026-12-28T14:57:58.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d7e163dbddd8",
-   "title": "Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike",
-   "published": "2026-12-28T14:26:30.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0296cf721571",
-   "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T14:17:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "dd323d97331d",
-   "title": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
-   "published": "2026-12-28T14:04:14.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "f42ab17c376b",
-   "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T10:02:14.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "e678c23783fb",
-   "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
-   "published": "2026-12-28T07:01:42.000Z",
    "coins": [
     "BTC"
    ]
