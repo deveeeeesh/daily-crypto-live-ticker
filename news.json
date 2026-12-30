@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-29T18:59:42.732Z",
+ "updated": "2026-12-30T00:18:42.991Z",
  "items": [
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T22:19:46.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "ee04c8ed81cc",
+   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T22:12:43.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "e1da377cc255",
+   "title": "Ethereum to pause attester slashing amid AI security concerns",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T20:35:54.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "1f40152b1968",
+   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+   "published": "2026-12-29T19:16:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "f4f2c1426051",
    "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
@@ -57,16 +97,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
    "published": "2026-12-29T13:46:45.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T13:28:28.000Z",
    "coins": [
     "BTC"
    ]
@@ -267,26 +297,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
    "published": "2026-12-28T03:28:24.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "ab65d1158115",
-   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T01:41:23.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "d8e119967e66",
-   "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
-   "published": "2026-12-27T21:20:35.000Z",
    "coins": [
     "BTC"
    ]
