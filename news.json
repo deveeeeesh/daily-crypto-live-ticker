@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-31T01:28:37.160Z",
+ "updated": "2026-12-31T08:25:48.351Z",
  "items": [
+  {
+   "id": "748b628fc62a",
+   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31T05:09:07.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "e5aff9d28267",
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-31T02:14:05.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "7a262a2978f6",
+   "title": "NSA names cryptographic algorithms at risk from AI advances",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T23:26:58.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "57a248d87e1e",
    "title": "US agencies name cryptographic algorithms at risk from AI advances",
@@ -269,36 +299,6 @@
    "published": "2026-12-29T12:11:54.000Z",
    "coins": [
     "BTC"
-   ]
-  },
-  {
-   "id": "b886b6a4b348",
-   "title": "Crypto’s biggest market winners and losers of 2026",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T11:00:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "bf081de905f4",
-   "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T10:35:56.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "17d25d2fda97",
-   "title": "Lido plans January governance vote for post-quantum staking transition",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T09:42:18.000Z",
-   "coins": [
-    "ETH"
    ]
   }
  ]
