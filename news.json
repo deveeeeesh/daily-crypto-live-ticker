@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-30T20:55:44.513Z",
+ "updated": "2026-12-31T01:28:37.160Z",
  "items": [
+  {
+   "id": "57a248d87e1e",
+   "title": "US agencies name cryptographic algorithms at risk from AI advances",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T23:26:58.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
+  {
+   "id": "565dc03c551d",
+   "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+   "published": "2026-12-30T22:36:25.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "31b90f52b7c5",
+   "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+   "published": "2026-12-30T22:34:33.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "3ff1a001367c",
+   "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
+   "published": "2026-12-30T22:32:39.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "c5a635208cb7",
+   "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+   "published": "2026-12-30T22:31:02.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-30T22:19:54.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "045ac3a98ba1",
+   "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+   "source": "The Block",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+   "published": "2026-12-30T22:00:42.000Z",
+   "coins": [
+    "ETH"
+   ]
+  },
   {
    "id": "d80ff7e891d8",
    "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
@@ -57,16 +127,6 @@
    "source": "Bitcoin Magazine",
    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
    "published": "2026-12-30T13:57:01.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T13:20:30.000Z",
    "coins": [
     "BTC"
    ]
