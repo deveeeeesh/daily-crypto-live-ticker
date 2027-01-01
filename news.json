@@ -1,6 +1,66 @@
 {
- "updated": "2027-01-01T02:46:24.576Z",
+ "updated": "2027-01-01T18:19:32.436Z",
  "items": [
+  {
+   "id": "21f2b0930905",
+   "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+   "published": "2027-01-01T18:01:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "a340f28706e4",
+   "title": "Where crypto’s biggest predictions went wrong in 2026",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2027-01-01T17:13:39.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "9c86b0d14ec2",
+   "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2027-01-01T16:14:13.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "7d7aff2b018b",
+   "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+   "source": "Decrypt",
+   "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+   "published": "2027-01-01T16:01:04.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "58899d56b37a",
+   "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2027-01-01T13:33:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "99462c0b12ea",
+   "title": "Here’s what happened in crypto today",
+   "source": "Cointelegraph",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2027-01-01T13:31:03.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "e5ad6f59d173",
    "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
@@ -37,16 +97,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
    "published": "2026-12-31T16:01:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "99462c0b12ea",
-   "title": "Here’s what happened in crypto today",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-31T14:10:18.000Z",
    "coins": [
     "BTC"
    ]
@@ -179,86 +229,6 @@
    "published": "2026-12-30T19:09:45.000Z",
    "coins": [
     "ETH"
-   ]
-  },
-  {
-   "id": "00574dc3df7b",
-   "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-   "source": "Decrypt",
-   "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-   "published": "2026-12-30T17:01:02.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "771818250e4f",
-   "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T16:21:32.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "5a65e6bbf8cd",
-   "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
-   "published": "2026-12-30T15:40:48.000Z",
-   "coins": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "a6cd7049651d",
-   "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
-   "published": "2026-12-30T14:46:11.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "0d2de7af46b4",
-   "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
-   "source": "Bitcoin Magazine",
-   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
-   "published": "2026-12-30T13:57:01.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "29e0e22db099",
-   "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T13:03:00.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "887f1c4d4ef3",
-   "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T11:44:23.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "24cea88a9ad5",
-   "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-30T11:00:00.000Z",
-   "coins": [
-    "BTC"
    ]
   }
  ]
