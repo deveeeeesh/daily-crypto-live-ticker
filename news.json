@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:28:16.486Z",
+ "updated": "2027-01-02T11:41:21.249Z",
  "items": [
   {
    "id": "293710f3ed53",
@@ -107,46 +107,6 @@
    "source": "Decrypt",
    "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
    "published": "2026-12-31T16:01:03.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "ac23eb714a84",
-   "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-31T10:25:50.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "2ea6b3b4c55b",
-   "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
-   "source": "The Block",
-   "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
-   "published": "2026-12-31T09:13:35.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "73a735591271",
-   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-31T08:38:29.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "748b628fc62a",
-   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-31T05:09:07.000Z",
    "coins": [
     "BTC"
    ]
