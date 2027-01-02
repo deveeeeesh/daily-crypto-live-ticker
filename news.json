@@ -1,6 +1,16 @@
 {
- "updated": "2027-01-01T23:52:03.957Z",
+ "updated": "2027-01-02T04:28:16.486Z",
  "items": [
+  {
+   "id": "293710f3ed53",
+   "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+   "source": "Bitcoin Magazine",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+   "published": "2027-01-02T01:56:51.000Z",
+   "coins": [
+    "BTC"
+   ]
+  },
   {
    "id": "21f2b0930905",
    "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
@@ -137,16 +147,6 @@
    "source": "Cointelegraph",
    "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
    "published": "2026-12-31T05:09:07.000Z",
-   "coins": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "e5aff9d28267",
-   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-   "source": "Cointelegraph",
-   "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-31T02:14:05.000Z",
    "coins": [
     "BTC"
    ]
